@@ -171,20 +171,49 @@ int sceKernelGetThreadCurrentPriority(void);
 int sceKernelGetThreadExitStatus(SceUID thid, int *status);
 
 /**
- * Check the thread stack?
+ * Get the room left on the calling thread's stack.
  *
- * @return Unknown.
+ * Inside ::sceKernelCallWithChangeStack it counts from the low end of the buffer given there.
+ *
+ * @return The number of bytes between the low end of the stack and the stack pointer.
  */
 int sceKernelCheckThreadStack(void);
 
 /**
- * Get the free stack size for a thread.
+ * Get how much of a thread's stack was never used.
  *
- * @param thid - The thread ID
+ * A new stack is filled with 0xFFFFFFFF, apart from its lowest word, and starting the thread again
+ * doesn't fill it again. The system scans up from the word above the lowest one for the first word
+ * that isn't 0xFFFFFFFF, so the result shows the deepest the stack was used in any run, not where
+ * the stack pointer is. A word the thread wrote 0xFFFFFFFF to counts as unused.
  *
- * @return The free size.
+ * @note The result is 16 times the index of that word, which is 4 times the unused bytes, so a
+ * stack that was never used gives 4 times its size.
+ *
+ * @param thid - The thread ID, or 0 for the calling thread
+ *
+ * @return The free size as above, or < 0 on error.
  */
 int sceKernelGetThreadStackFreeSize(SceUID thid);
+
+/** A function that ::sceKernelCallWithChangeStack calls */
+typedef int (*SceKernelChangeStackFunc)(int arg);
+
+/**
+ * Call a function on a stack that the caller gives.
+ *
+ * The function runs with its stack pointer in the buffer, and the thread's stack bounds, as
+ * ::sceKernelCheckThreadStack and TLS see them, are the buffer's until it returns. The thread gets
+ * its own bounds back after the call. Calls can be nested.
+ *
+ * @param base - The low end of the buffer to use as the stack
+ * @param size - The size of the buffer in bytes
+ * @param func - The function to call
+ * @param arg - The argument to pass to it
+ *
+ * @return The value the function returns.
+ */
+int sceKernelCallWithChangeStack(void *base, SceSize size, SceKernelChangeStackFunc func, int arg);
 
 /**
   * Get the status information for the specified thread.
