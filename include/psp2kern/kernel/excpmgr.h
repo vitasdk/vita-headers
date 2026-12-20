@@ -68,7 +68,10 @@ VITASDK_BUILD_ASSERT_EQ(0x28, SceExcpmgrWatchpointState); // size is from FW 3.6
 
 typedef struct SceExcpmgrData {
 	int nestedExceptionCount[4]; //!< Active UNDEF, PABT, or DABT exception depth on each CPU core.
-	int reserved[4]; //!< Zero-initialized BSS; ignored on FW 3.60.
+	union {
+		int reserved[4]; //!< Zero-initialized BSS; ignored on FW 3.60.
+		int SCE_DEPRECATED_EX(unused[4], "use reserved instead");
+	};
 	void *ExcpStackTop[4]; //!< Base address of each CPU core's 0x1000-byte exception stack.
 	void *ExcpStackBottom[4]; //!< Address immediately after each CPU core's exception stack, used as its initial stack pointer.
 	void *kernelProcessContext; //!< A pointer to the kernel's ::SceKernelProcessContext,
@@ -130,7 +133,10 @@ typedef struct SceExcpmgrExceptionContext {
 	uint32_t TPIDRURO;
 	uint32_t TPIDRPRW;
 	uint32_t TTBR1;
-	uint32_t reserved68; //!< Not written or read on FW 3.60; contains indeterminate exception-stack data.
+	union {
+		uint32_t reserved68; //!< Not written or read on FW 3.60; contains indeterminate exception-stack data.
+		uint32_t SCE_DEPRECATED_EX(unused68, "use reserved68 instead");
+	};
 	uint32_t DACR;
 	uint32_t DFSR;
 	uint32_t IFSR;
@@ -156,13 +162,25 @@ typedef struct SceExcpmgrExceptionContext {
 	uint32_t PMXEVCNTR4;
 	uint32_t PMXEVTYPER5;
 	uint32_t PMXEVCNTR5;
-	uint32_t reserved_D0; //!< Not written or read on FW 3.60; contains indeterminate exception-stack data.
-	uint32_t waypoint_control; //!< Bit 0 is set during initialization and after exception processing;
-	                          //!< bits 8-12 contain the current index in the waypoint ring buffer.
+	union {
+		uint32_t reserved_D0; //!< Not written or read on FW 3.60; contains indeterminate exception-stack data.
+		uint32_t SCE_DEPRECATED_EX(unusedD0, "use reserved_D0 instead");
+	};
+	union {
+		uint32_t waypoint_control; //!< Bit 0 is set during initialization and after exception processing;
+		                          //!< bits 8-12 contain the current index in the waypoint ring buffer.
+		uint32_t SCE_DEPRECATED_EX(unkD4, "use waypoint_control instead");
+	};
 	uint32_t DBGSCRext;
-	uint32_t reserved_DC[9]; //!< Not written or read on FW 3.60; contents are indeterminate exception-stack data.
+	union {
+		uint32_t reserved_DC[9]; //!< Not written or read on FW 3.60; contents are indeterminate exception-stack data.
+		uint32_t SCE_DEPRECATED_EX(unusedDC[9], "use reserved_DC instead");
+	};
 	uint64_t VFP_registers[32]; //!< Content of floating-point registers D0-D31.
-	SceArmWaypoint waypoints[32]; //!< Circular ARM waypoint trace history.
+	union {
+		SceArmWaypoint waypoints[32]; //!< Circular ARM waypoint trace history.
+		uint32_t SCE_DEPRECATED_EX(unk200[128], "use waypoints instead");
+	};
 } SceExcpmgrExceptionContext;
 VITASDK_BUILD_ASSERT_EQ(0x400, SceExcpmgrExceptionContext); // size is from FW 3.60
 

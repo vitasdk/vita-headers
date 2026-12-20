@@ -39,18 +39,39 @@ typedef enum SceCoredumpOutputMode {
  */
 typedef struct SceCoredumpTriggerParam {
 	SceSize size; //!< Size supplied from the start of this structure; normally `sizeof(SceCoredumpTriggerParam)`.
-	int dump_level; //!< Section-selection bitmask. 0 uses a registry preset; intermediate masks are valid.
-	int output_mode; //!< One of ::SceCoredumpOutputMode.
-	SceSize custom_path_len; //!< Size of \c custom_path including its terminating NUL; maximum 0x400.
-	int custom_path; //!< Pointer to the custom host0 subdirectory, represented as an \c int for backwards compatibility.
+	union {
+		int dump_level; //!< Section-selection bitmask. 0 uses a registry preset; intermediate masks are valid.
+		int SCE_DEPRECATED_EX(data_0x04, "use dump_level instead");
+	};
+	union {
+		int output_mode; //!< One of ::SceCoredumpOutputMode.
+		int SCE_DEPRECATED_EX(data_0x08, "use output_mode instead");
+	};
+	union {
+		SceSize custom_path_len; //!< Size of \c custom_path including its terminating NUL; maximum 0x400.
+		int SCE_DEPRECATED_EX(data_0x0C, "use custom_path_len instead");
+	};
+	union {
+		int custom_path; //!< Pointer to the custom host0 subdirectory, represented as an \c int for backwards compatibility.
+		int SCE_DEPRECATED_EX(data_0x10, "use custom_path instead");
+	};
 	SceSize titleid_len; //!< Number of bytes to copy from \c titleid; maximum 10.
 	const char *titleid; //!< Title ID; required when \c titleid_len is nonzero.
 	SceSize app_name_len; //!< Number of bytes to copy from \c app_name; maximum 0x80.
 	const char *app_name; //!< Application name; required when \c app_name_len is nonzero.
-	int app_version; //!< Decimal application version; for example, 100 is 01.00.
-	int crash_cause; //!< -2 requests a manual dump, 1 identifies a GPU exception, and 3 identifies an AppMgr-detected hang.
+	union {
+		int app_version; //!< Decimal application version; for example, 100 is 01.00.
+		int SCE_DEPRECATED_EX(data_0x24, "use app_version instead");
+	};
+	union {
+		int crash_cause; //!< -2 requests a manual dump, 1 identifies a GPU exception, and 3 identifies an AppMgr-detected hang.
+		int SCE_DEPRECATED_EX(data_0x28, "use crash_cause instead");
+	};
 	SceUID crash_thid; //!< Thread whose stop reason is inspected when \c crash_cause does not force a stop reason.
-	int use_gpu_crash_filename; //!< Nonzero selects a GPUCRASH filename when \c crash_cause is 1.
+	union {
+		int use_gpu_crash_filename; //!< Nonzero selects a GPUCRASH filename when \c crash_cause is 1.
+		int SCE_DEPRECATED_EX(data_0x30, "use use_gpu_crash_filename instead");
+	};
 } SceCoredumpTriggerParam;
 VITASDK_BUILD_ASSERT_EQ(0x34, SceCoredumpTriggerParam); // size is from FW 3.60
 

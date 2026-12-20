@@ -99,16 +99,50 @@ typedef enum SceAppMgrProcessExitSpawnMode {
  */
 typedef struct SceAppMgrLaunchParam {
 	SceSize size;                       //!< Ignored on FW 3.60; initialize to the size of this structure.
-	unsigned int attr;                  //!< Bitwise OR of ::SceAppMgrLaunchParamAttr values.
-	unsigned int cpu_affinity_mask;       //!< Game-only CPU affinity mask; zero selects the default.
-	SceInt32 init_priority;               //!< Initial priority for game and system applications.
-	SceSize stack_size;                   //!< Main-thread stack size for game and system applications.
-	unsigned int reserved0;             //!< Copied for game launches but ignored by Processmgr on FW 3.60.
-	SceUID budget_id;                     //!< Game-only process-budget selector or UID.
-	unsigned int reserved1;             //!< Ignored by AppMgr on FW 3.60.
-	unsigned int process_exit_spawn_mode;  //!< One of ::SceAppMgrProcessExitSpawnMode.
-	ScePID process_exit_spawn_pid;          //!< PID prepared using ::ksceKernelKillProcess with option 2.
-	unsigned int reserved2[3];          //!< Ignored by AppMgr on FW 3.60.
+	union {
+		unsigned int attr;                  //!< Bitwise OR of ::SceAppMgrLaunchParamAttr values.
+		unsigned int SCE_DEPRECATED_EX(unk_4, "use attr instead");
+	};
+	union {
+		unsigned int cpu_affinity_mask;       //!< Game-only CPU affinity mask; zero selects the default.
+		unsigned int SCE_DEPRECATED_EX(unk_8, "use cpu_affinity_mask instead");
+	};
+	union {
+		SceInt32 init_priority;               //!< Initial priority for game and system applications.
+		unsigned int SCE_DEPRECATED_EX(unk_C, "use init_priority instead");
+	};
+	union {
+		SceSize stack_size;                   //!< Main-thread stack size for game and system applications.
+		unsigned int SCE_DEPRECATED_EX(unk_10, "use stack_size instead");
+	};
+	union {
+		unsigned int reserved0;             //!< Copied for game launches but ignored by Processmgr on FW 3.60.
+		unsigned int SCE_DEPRECATED_EX(unk_14, "use reserved0 instead");
+	};
+	union {
+		SceUID budget_id;                     //!< Game-only process-budget selector or UID.
+		unsigned int SCE_DEPRECATED_EX(unk_18, "use budget_id instead");
+	};
+	union {
+		unsigned int reserved1;             //!< Ignored by AppMgr on FW 3.60.
+		unsigned int SCE_DEPRECATED_EX(unk_1C, "use reserved1 instead");
+	};
+	union {
+		unsigned int process_exit_spawn_mode;  //!< One of ::SceAppMgrProcessExitSpawnMode.
+		unsigned int SCE_DEPRECATED_EX(unk_20, "use process_exit_spawn_mode instead");
+	};
+	union {
+		ScePID process_exit_spawn_pid;          //!< PID prepared using ::ksceKernelKillProcess with option 2.
+		unsigned int SCE_DEPRECATED_EX(unk_24, "use process_exit_spawn_pid instead");
+	};
+	union {
+		unsigned int reserved2[3];          //!< Ignored by AppMgr on FW 3.60.
+		struct {
+			unsigned int SCE_DEPRECATED_EX(unk_28, "use reserved2 instead");
+			unsigned int SCE_DEPRECATED_EX(unk_2C, "use reserved2 instead");
+			unsigned int SCE_DEPRECATED_EX(unk_30, "use reserved2 instead");
+		};
+	};
 } SceAppMgrLaunchParam;
 VITASDK_BUILD_ASSERT_EQ(0x34, SceAppMgrLaunchParam); // size is from FW 3.60
 

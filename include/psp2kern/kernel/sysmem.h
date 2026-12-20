@@ -37,32 +37,64 @@ typedef enum SceKernelMemoryRefPerm {
 // specific to 3.60
 typedef struct SceKernelAllocMemBlockKernelOpt {
 	SceSize size;                   //!< Size of this structure.
-	SceUInt32 reserved;             //!< Ignored on FW 3.60.
+	union {
+		SceUInt32 reserved;             //!< Ignored on FW 3.60.
+		SceUInt32 SCE_DEPRECATED_EX(field_4, "use reserved instead");
+	};
 	SceUInt32 attr;                 //!< Bitwise OR of ::SceKernelAllocMemBlockAttr values.
-	void *vbase;                    //!< Optional virtual base address.
+	union {
+		void *vbase;                    //!< Optional virtual base address.
+		SceUInt32 SCE_DEPRECATED_EX(field_C, "use vbase instead");
+	};
 	void *paddr;                    //!< Optional physical base address.
 	SceSize alignment;
 	SceSize extraLow;
 	SceSize extraHigh;
-	SceUID baseMemBlock;            //!< Base memblock UID, used with ::SCE_KERNEL_ALLOC_MEMBLOCK_ATTR_HAS_BASE.
+	union {
+		SceUID baseMemBlock;            //!< Base memblock UID, used with ::SCE_KERNEL_ALLOC_MEMBLOCK_ATTR_HAS_BASE.
+		SceUInt32 SCE_DEPRECATED_EX(mirror_blockid, "use baseMemBlock instead");
+	};
 	SceUID pid;
-	const SceKernelPAVector *paddr_list; //!< Input physical-address vector.
-	/** Round allocation size up to this many bytes when ::SCE_KERNEL_ALLOC_MEMBLOCK_ATTR_HAS_ROUNDUP is set.
-	 * FW 3.60 accepts 0x1000, 0x10000, 0x100000, or 0x1000000; the default is 0x1000.
-	 */
-	SceSize roundupUnitSize;
-	SceUInt8 domain;                //!< Domain selector used with ::SCE_KERNEL_ALLOC_MEMBLOCK_ATTR_HAS_DOMAIN; FW 3.60 VM allocations use 2.
-	SceUInt8 reservedDomain[3];     //!< Unused padding on FW 3.60.
-	/** Allowed sceKernelOpenMemBlock flags: 0x10 (read) or 0x30 (read/write, where supported).
-	 * ::SCE_KERNEL_ALLOC_MEMBLOCK_ATTR_HAS_OPEN_RESTRICTIONS requires
-	 * ::SCE_KERNEL_ALLOC_MEMBLOCK_ATTR_ENABLE_OPEN; enabling open alone defaults to 0x30.
-	 */
-	SceUInt32 allowedOpenFlags;
-	/** Bit i requires capability i in the opening process's self-auth information.
-	 * Used with ::SCE_KERNEL_ALLOC_MEMBLOCK_ATTR_HAS_OPEN_RESTRICTIONS.
-	 * FW 3.60's open check accepts only capability bits 1 and 133.
-	 */
-	SceUInt32 requiredCapabilityMask[8];
+	SceKernelPAVector *paddr_list; //!< Input physical-address vector.
+	union {
+		/** Round allocation size up to this many bytes when ::SCE_KERNEL_ALLOC_MEMBLOCK_ATTR_HAS_ROUNDUP is set.
+		 * FW 3.60 accepts 0x1000, 0x10000, 0x100000, or 0x1000000; the default is 0x1000.
+		 */
+		SceSize roundupUnitSize;
+		SceUInt32 SCE_DEPRECATED_EX(field_2C, "use roundupUnitSize instead");
+	};
+	union {
+		struct {
+			SceUInt8 domain;                //!< Domain selector used with ::SCE_KERNEL_ALLOC_MEMBLOCK_ATTR_HAS_DOMAIN; FW 3.60 VM allocations use 2.
+			SceUInt8 reservedDomain[3];     //!< Unused padding on FW 3.60.
+		};
+		SceUInt32 SCE_DEPRECATED_EX(field_30, "use domain instead");
+	};
+	union {
+		/** Allowed sceKernelOpenMemBlock flags: 0x10 (read) or 0x30 (read/write, where supported).
+		 * ::SCE_KERNEL_ALLOC_MEMBLOCK_ATTR_HAS_OPEN_RESTRICTIONS requires
+		 * ::SCE_KERNEL_ALLOC_MEMBLOCK_ATTR_ENABLE_OPEN; enabling open alone defaults to 0x30.
+		 */
+		SceUInt32 allowedOpenFlags;
+		SceUInt32 SCE_DEPRECATED_EX(field_34, "use allowedOpenFlags instead");
+	};
+	union {
+		/** Bit i requires capability i in the opening process's self-auth information.
+		 * Used with ::SCE_KERNEL_ALLOC_MEMBLOCK_ATTR_HAS_OPEN_RESTRICTIONS.
+		 * FW 3.60's open check accepts only capability bits 1 and 133.
+		 */
+		SceUInt32 requiredCapabilityMask[8];
+		struct {
+			SceUInt32 SCE_DEPRECATED_EX(field_38, "use requiredCapabilityMask instead");
+			SceUInt32 SCE_DEPRECATED_EX(field_3C, "use requiredCapabilityMask instead");
+			SceUInt32 SCE_DEPRECATED_EX(field_40, "use requiredCapabilityMask instead");
+			SceUInt32 SCE_DEPRECATED_EX(field_44, "use requiredCapabilityMask instead");
+			SceUInt32 SCE_DEPRECATED_EX(field_48, "use requiredCapabilityMask instead");
+			SceUInt32 SCE_DEPRECATED_EX(field_4C, "use requiredCapabilityMask instead");
+			SceUInt32 SCE_DEPRECATED_EX(field_50, "use requiredCapabilityMask instead");
+			SceUInt32 SCE_DEPRECATED_EX(field_54, "use requiredCapabilityMask instead");
+		};
+	};
 } SceKernelAllocMemBlockKernelOpt;
 VITASDK_BUILD_ASSERT_EQ(0x58, SceKernelAllocMemBlockKernelOpt); // size is from FW 3.60
 
@@ -78,7 +110,7 @@ typedef SceKernelAllocMemBlockKernelOpt SceKernelAllocMemBlockOptKernel;
  *
  * @return SceUID of the memory block on success, < 0 on error.
 */
-SceUID ksceKernelAllocMemBlock(const char *name, SceKernelMemBlockType type, SceSize size, const SceKernelAllocMemBlockKernelOpt *opt);
+SceUID ksceKernelAllocMemBlock(const char *name, SceKernelMemBlockType type, SceSize size, SceKernelAllocMemBlockKernelOpt *opt);
 
 /**
  * Frees new memory block
@@ -257,7 +289,7 @@ int ksceKernelUserUnmap(SceUID uid);
  *
  * @return 0 on success, < 0 on error.
  */
-int ksceKernelLockRange(const void *addr, SceSize size);
+int ksceKernelLockRange(void *addr, SceSize size);
 
 /**
  * Locks a memory range for a process (pid)
@@ -272,7 +304,7 @@ int ksceKernelLockRange(const void *addr, SceSize size);
  *
  * @return 0 on success, < 0 on error.
  */
-int ksceKernelLockRangeProc(ScePID pid, const void *addr, SceSize size);
+int ksceKernelLockRangeProc(ScePID pid, void *addr, SceSize size);
 
 /**
  * Locks a memory range, checking for a given permission
@@ -287,7 +319,7 @@ int ksceKernelLockRangeProc(ScePID pid, const void *addr, SceSize size);
  *
  * @return 0 on success, < 0 on error.
  */
-int ksceKernelLockRangeWithMode(SceKernelMemoryRefPerm perm, const void *addr, SceSize size);
+int ksceKernelLockRangeWithMode(SceKernelMemoryRefPerm perm, void *addr, SceSize size);
 
 /**
  * Unlocks a memory range
@@ -301,7 +333,7 @@ int ksceKernelLockRangeWithMode(SceKernelMemoryRefPerm perm, const void *addr, S
  *
  * @return 0 on success, < 0 on error.
  */
-int ksceKernelUnlockRange(const void *addr, SceSize size);
+int ksceKernelUnlockRange(void *addr, SceSize size);
 
 /**
  * Unlocks a memory range for a process (pid)
@@ -316,7 +348,7 @@ int ksceKernelUnlockRange(const void *addr, SceSize size);
  *
  * @return 0 on success, < 0 on error.
  */
-int ksceKernelUnlockRangeProc(ScePID pid, const void *addr, SceSize size);
+int ksceKernelUnlockRangeProc(ScePID pid, void *addr, SceSize size);
 
 /**
  * Unlocks a memory range checking for a given permission
@@ -331,7 +363,7 @@ int ksceKernelUnlockRangeProc(ScePID pid, const void *addr, SceSize size);
  *
  * @return 0 on success, < 0 on error.
  */
-int ksceKernelUnlockRangeWithMode(SceKernelMemoryRefPerm perm, const void *addr, SceSize size);
+int ksceKernelUnlockRangeWithMode(SceKernelMemoryRefPerm perm, void *addr, SceSize size);
 
 
 SceUID ksceKernelAllocPartitionMemBlock(SceUID part, const char *name, SceKernelMemBlockType type, SceSize size, const SceKernelAllocMemBlockOptKernel *pOpt);

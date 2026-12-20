@@ -351,7 +351,7 @@ typedef int (* SceKernelCoredumpTriggerFunc)(
 	ScePID pid,
 	SceKernelCoredumpStateUpdateCallback update_func,
 	SceKernelCoredumpStateFinishCallback finish_func,
-	const SceCoredumpTriggerParam *param
+	SceCoredumpTriggerParam *param
 );
 
 /**

@@ -18,8 +18,14 @@ typedef SceUInt32 SceSmSchedRequestId; //!< Secure-module scheduler request ID.
 typedef int SceSblSmCommId; //!< Signed VitaSDK type for ::SceSmSchedRequestId; -1 means no active request.
 
 typedef struct SceSblSmCommPair {
-	int result; //!< Result or error returned by the secure module.
-	int status; //!< Secure-module scheduler state; one of ::SceSmStatus.
+	union {
+		int result; //!< Result or error returned by the secure module.
+		int SCE_DEPRECATED_EX(data_00, "use result instead");
+	};
+	union {
+		int status; //!< Secure-module scheduler state; one of ::SceSmStatus.
+		int SCE_DEPRECATED_EX(data_04, "use status instead");
+	};
 } SceSblSmCommPair;
 VITASDK_BUILD_ASSERT_EQ(8, SceSblSmCommPair);
 

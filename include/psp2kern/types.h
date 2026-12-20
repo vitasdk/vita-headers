@@ -160,10 +160,16 @@ VITASDK_BUILD_ASSERT_EQ(0x40, SceSharedSecret);
 /** SELF authorization information returned by AuthMgr and stored by Processmgr. */
 typedef struct SceSelfAuthInfo {
 	SceUInt64 program_authority_id; //!< Program authority identifier.
-	SceUInt64 program_sceversion;   //!< Program SCE version used by the secure-module authorization chain.
+	union {
+		SceUInt64 program_sceversion;   //!< Program SCE version used by the secure-module authorization chain.
+		uint8_t SCE_DEPRECATED_EX(padding[8], "use program_sceversion instead");
+	};
 	uint8_t capability[0x20];       //!< 256-bit capability bitset.
 	uint8_t attribute[0x20];        //!< 256-bit authorization attribute bitset.
-	SceSharedSecret shared_secret;  //!< Secure-module authorization state, including the process klicensee.
+	union {
+		SceSharedSecret shared_secret;  //!< Secure-module authorization state, including the process klicensee.
+		SceSharedSecret SCE_DEPRECATED_EX(secret, "use shared_secret instead");
+	};
 } SceSelfAuthInfo;
 VITASDK_BUILD_ASSERT_EQ(0x90, SceSelfAuthInfo);
 

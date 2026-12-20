@@ -86,7 +86,7 @@ int sceAudioOutOutput(int port, const void *buf);
  *
  * @return 0 on success, or a negative ::SceAudioOutErrorCode value.
  */
-int sceAudioOutSetVolume(int port, int ch, const int *vol);
+int sceAudioOutSetVolume(int port, SceAudioOutChannelFlag ch, int *vol);
 
 /**
  * Change an output port's configuration.
