@@ -1558,6 +1558,69 @@ int sceGxmCreateDeferredContext(const SceGxmDeferredContextParams *params, SceGx
 int sceGxmDestroyDeferredContext(SceGxmContext *context);
 
 /**
+ * Give a deferred context a new VDM buffer, which its command lists use from its start.
+ *
+ * @param[in] context - The deferred context.
+ * @param[in] mem - The buffer.
+ * @param[in] size - The size of the buffer in bytes.
+ *
+ * @return 0 on success, < 0 on error.
+ */
+int sceGxmSetDeferredContextVdmBuffer(SceGxmContext *context, void *mem, unsigned int size);
+
+/**
+ * Give a deferred context a new vertex buffer, which its command lists use from its start.
+ *
+ * @param[in] context - The deferred context.
+ * @param[in] mem - The buffer.
+ * @param[in] size - The size of the buffer in bytes.
+ *
+ * @return 0 on success, < 0 on error.
+ */
+int sceGxmSetDeferredContextVertexBuffer(SceGxmContext *context, void *mem, unsigned int size);
+
+/**
+ * Give a deferred context a new fragment buffer, which its command lists use from its start.
+ *
+ * @param[in] context - The deferred context.
+ * @param[in] mem - The buffer.
+ * @param[in] size - The size of the buffer in bytes.
+ *
+ * @return 0 on success, < 0 on error.
+ */
+int sceGxmSetDeferredContextFragmentBuffer(SceGxmContext *context, void *mem, unsigned int size);
+
+/**
+ * Get where a deferred context writes next in its VDM buffer.
+ *
+ * @param[in] context - The deferred context.
+ * @param[out] mem - Receives the address of the next byte the context will use.
+ *
+ * @return 0 on success, < 0 on error.
+ */
+int sceGxmGetDeferredContextVdmBuffer(SceGxmContext *context, void **mem);
+
+/**
+ * Get where a deferred context writes next in its vertex buffer.
+ *
+ * @param[in] context - The deferred context.
+ * @param[out] mem - Receives the address of the next byte the context will use.
+ *
+ * @return 0 on success, < 0 on error.
+ */
+int sceGxmGetDeferredContextVertexBuffer(SceGxmContext *context, void **mem);
+
+/**
+ * Get where a deferred context writes next in its fragment buffer.
+ *
+ * @param[in] context - The deferred context.
+ * @param[out] mem - Receives the address of the next byte the context will use.
+ *
+ * @return 0 on success, < 0 on error.
+ */
+int sceGxmGetDeferredContextFragmentBuffer(SceGxmContext *context, void **mem);
+
+/**
  * Enables debug validation during execution.
  *
  * @param[in] context - The sceGxm context whether to enable validation.

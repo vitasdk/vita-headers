@@ -194,6 +194,88 @@ int sceIoSyncByFd(SceUID fd, int flag);
   */
 int sceIoCancel(SceUID fd);
 
+/**
+  * Open or create a file asynchronously.
+  *
+  * The request is queued and the call returns at once with the UID of an event. The request's
+  * result can be taken by waiting on that event with ::sceKernelWaitEvent for pattern 1, and the
+  * event is released with ::sceIoComplete afterwards. Without a parameter block, the event's user
+  * data is the 64-bit result, sign-extended for an error. With one, the user data is the block's
+  * address and the system writes the result to the block's first 8 bytes.
+  *
+  * @param file - Pointer to a string holding the name of the file to open.
+  * @param flags - Libc styled flags that are or'ed together (One or more ::SceIoMode).
+  * @param mode - One or more ::SceIoAccessMode flags or'ed together. Can also use Unix absolute permissions.
+  * @param param - An optional 0x18 byte parameter block that receives the result, or NULL
+  *
+  * @return The UID of the request's event, or < 0 on error. The request's result is the file descriptor, or < 0 on error.
+  */
+SceUID sceIoOpenAsync(const char *file, int flags, SceMode mode, void *param);
+
+/**
+  * Close a file descriptor asynchronously.
+  *
+  * The request is queued and the call returns at once with the UID of an event. The request's
+  * result can be taken by waiting on that event with ::sceKernelWaitEvent for pattern 1, and the
+  * event is released with ::sceIoComplete afterwards. Without a parameter block, the event's user
+  * data is the 64-bit result, sign-extended for an error. With one, the user data is the block's
+  * address and the system writes the result to the block's first 8 bytes.
+  *
+  * @param fd - The file descriptor to close.
+  * @param param - An optional 0x18 byte parameter block that receives the result, or NULL
+  *
+  * @return The UID of the request's event, or < 0 on error. The request's result is 0, or < 0 on error.
+  */
+SceUID sceIoCloseAsync(SceUID fd, void *param);
+
+/**
+  * Read input asynchronously.
+  *
+  * The request is queued and the call returns at once with the UID of an event. The request's
+  * result can be taken by waiting on that event with ::sceKernelWaitEvent for pattern 1, and the
+  * event is released with ::sceIoComplete afterwards. Without a parameter block, the event's user
+  * data is the 64-bit result, sign-extended for an error. With one, the user data is the block's
+  * address and the system writes the result to the block's first 8 bytes.
+  *
+  * @param fd - Opened file descriptor to read from
+  * @param data - Pointer to the buffer where the read data will be placed
+  * @param size - Size of the read in bytes
+  * @param param - An optional 0x18 byte parameter block that receives the result, or NULL
+  *
+  * @return The UID of the request's event, or < 0 on error. The request's result is the number of bytes read, or < 0 on error.
+  */
+SceUID sceIoReadAsync(SceUID fd, void *data, SceSize size, void *param);
+
+/**
+  * Write output asynchronously.
+  *
+  * The request is queued and the call returns at once with the UID of an event. The request's
+  * result can be taken by waiting on that event with ::sceKernelWaitEvent for pattern 1, and the
+  * event is released with ::sceIoComplete afterwards. Without a parameter block, the event's user
+  * data is the 64-bit result, sign-extended for an error. With one, the user data is the block's
+  * address and the system writes the result to the block's first 8 bytes.
+  *
+  * @param fd - Opened file descriptor to write to
+  * @param data - Pointer to the data to write
+  * @param size - Size of data to write
+  * @param param - An optional 0x18 byte parameter block that receives the result, or NULL
+  *
+  * @return The UID of the request's event, or < 0 on error. The request's result is the number of bytes written, or < 0 on error.
+  */
+SceUID sceIoWriteAsync(SceUID fd, const void *data, SceSize size, void *param);
+
+/**
+  * Release the event of an asynchronous request.
+  *
+  * Call it once the request's result was taken. A request that was cancelled before it started no
+  * longer has an event, so it gives an error.
+  *
+  * @param uid - The UID an asynchronous call returned
+  *
+  * @return 0 on success, < 0 on error.
+  */
+int sceIoComplete(SceUID uid);
+
 int sceIoGetPriority(SceUID fd);
 int sceIoGetProcessDefaultPriority(void);
 int sceIoGetThreadDefaultPriority(void);
