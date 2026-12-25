@@ -11,7 +11,7 @@ var group__SceVoiceUser =
     [ "SceVoiceEvent", "group__SceVoiceUser.html#structSceVoiceEvent", [
       [ "event_type", "group__SceVoiceUser.html#ga78f80fd983b9b6d0307cf132f2012fc1", null ],
       [ "user_data", "group__SceVoiceUser.html#ga1440e5495522c0c37e0e319cc8664eeb", null ],
-      [ "event_payload", "group__SceVoiceUser.html#ga82c0a6ecac018db0bf8eff16b50f0cc7", null ]
+      [ "event_payload", "group__SceVoiceUser.html#ga6dfa46cad746a2abef18eb459073cd2c", null ]
     ] ],
     [ "SceVoiceInitParam", "group__SceVoiceUser.html#structSceVoiceInitParam", [
       [ "application_type", "group__SceVoiceUser.html#gaf20a369a7e5deea750c575fede00fa59", null ],
@@ -28,7 +28,7 @@ var group__SceVoiceUser =
       [ "threshold", "group__SceVoiceUser.html#ga7f67521b26916a2ddc5728e695883806", null ],
       [ "mute_flag", "group__SceVoiceUser.html#ga9a08a4338184779314e0348dd3da02f0", null ],
       [ "volume", "group__SceVoiceUser.html#ga68c25d735c992e09e91a319658d2a7b7", null ],
-      [ "data", "group__SceVoiceUser.html#gad43aa9f9ee8cfc920465c14a9a9be36c", null ],
+      [ "data", "group__SceVoiceUser.html#ga0567c8dd9bec617e156dc28362407620", null ],
       [ "pcm_data_type", "group__SceVoiceUser.html#ga906222aa508c1ff99603142203be793d", null ],
       [ "sampling_rate", "group__SceVoiceUser.html#ga91608c7c7de29adbc61b5ad43e9e05d8", null ]
     ] ],
@@ -182,9 +182,9 @@ var group__SceVoiceUser =
     [ "SceVoiceEventAudioInputOwnershipChanged::reserved", "group__SceVoiceUser.html#ga20d9896b1fd20df32c5349c94503d2f7", null ],
     [ "SceVoiceEvent::event_type", "group__SceVoiceUser.html#ga78f80fd983b9b6d0307cf132f2012fc1", null ],
     [ "SceVoiceEvent::user_data", "group__SceVoiceUser.html#ga1440e5495522c0c37e0e319cc8664eeb", null ],
-    [ "SceVoiceEvent::@11::port_data_ready", "group__SceVoiceUser.html#ga4588717ee1c3ba398ad2d8b741e9be93", null ],
-    [ "SceVoiceEvent::@11::audio_input_ownership_changed", "group__SceVoiceUser.html#ga7de3b56f9a445208636c0a80474a2b71", null ],
-    [ "SceVoiceEvent::event_payload", "group__SceVoiceUser.html#ga82c0a6ecac018db0bf8eff16b50f0cc7", null ],
+    [ "SceVoiceEvent::@165307117145072364126025023217305100356033167356::port_data_ready", "group__SceVoiceUser.html#ga07a3d66a5e585bfec19047f5d897c061", null ],
+    [ "SceVoiceEvent::@165307117145072364126025023217305100356033167356::audio_input_ownership_changed", "group__SceVoiceUser.html#ga89e2e1c416eda66a1a7802888827d01e", null ],
+    [ "SceVoiceEvent::event_payload", "group__SceVoiceUser.html#ga6dfa46cad746a2abef18eb459073cd2c", null ],
     [ "SceVoiceInitParam::application_type", "group__SceVoiceUser.html#gaf20a369a7e5deea750c575fede00fa59", null ],
     [ "SceVoiceInitParam::event_callback", "group__SceVoiceUser.html#ga9fb7c9d9e0f3fd2c5aed0005023471f5", null ],
     [ "SceVoiceInitParam::user_data", "group__SceVoiceUser.html#gaf42af2f83901cfe7aefb4a266063da21", null ],
@@ -195,9 +195,9 @@ var group__SceVoiceUser =
     [ "SceVoicePortParam::threshold", "group__SceVoiceUser.html#ga7f67521b26916a2ddc5728e695883806", null ],
     [ "SceVoicePortParam::mute_flag", "group__SceVoiceUser.html#ga9a08a4338184779314e0348dd3da02f0", null ],
     [ "SceVoicePortParam::volume", "group__SceVoiceUser.html#ga68c25d735c992e09e91a319658d2a7b7", null ],
-    [ "SceVoicePortParam::@12::buffer_size", "group__SceVoiceUser.html#gaffbb0096d68da5cf109900f8cd9daa8c", null ],
-    [ "SceVoicePortParam::@12::bit_rate", "group__SceVoiceUser.html#gafaa102c9de57572c78a35252508617ef", null ],
-    [ "SceVoicePortParam::data", "group__SceVoiceUser.html#gad43aa9f9ee8cfc920465c14a9a9be36c", null ],
+    [ "SceVoicePortParam::@257226356315044340133050325251250326007007111155::buffer_size", "group__SceVoiceUser.html#gacd31e74942a3d2b9a10008d322c19802", null ],
+    [ "SceVoicePortParam::@257226356315044340133050325251250326007007111155::bit_rate", "group__SceVoiceUser.html#ga0661818db90d8d924d6a7ba5a8bda8cf", null ],
+    [ "SceVoicePortParam::data", "group__SceVoiceUser.html#ga0567c8dd9bec617e156dc28362407620", null ],
     [ "SceVoicePortParam::pcm_data_type", "group__SceVoiceUser.html#ga906222aa508c1ff99603142203be793d", null ],
     [ "SceVoicePortParam::sampling_rate", "group__SceVoiceUser.html#ga91608c7c7de29adbc61b5ad43e9e05d8", null ],
     [ "SceVoiceResourceInfo::max_voice_input_ports", "group__SceVoiceUser.html#ga62163b9ed7eccd8595548a3ab173cc0e", null ],

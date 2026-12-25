@@ -152,7 +152,7 @@ var group__SceIofilemgrKernel =
     [ "SCE_CST_MT", "group__SceIofilemgrKernel.html#gad6fcd74ddb836b83e71785a2d2f84ca6", null ],
     [ "ksceIoGetGUIDFdList", "group__SceIofilemgrKernel.html#ga070acc1bf9cf932cbbea17bdbf5eb44e", null ],
     [ "ksceIoGetPUIDFdList", "group__SceIofilemgrKernel.html#ga7830331102d8c2be40e37a949cb077db", null ],
-    [ "SceIoPathMappingFunc", "group__SceIofilemgrKernel.html#ga9782e04cf0d41fc606acca274f7f48ba", null ],
+    [ "SceIoPathMappingFunc", "group__SceIofilemgrKernel.html#ga61a1ade45317e0f4d0df8235a3ce1bda", null ],
     [ "SceIoMode", "group__SceIofilemgrKernel.html#ga89dbb113ece9b0f49d1a3a0e047da388", [
       [ "SCE_O_RDONLY", "group__SceIofilemgrKernel.html#gga89dbb113ece9b0f49d1a3a0e047da388a6cadd0f04c521c58f5edf07e4b28e2bf", null ],
       [ "SCE_O_WRONLY", "group__SceIofilemgrKernel.html#gga89dbb113ece9b0f49d1a3a0e047da388a36d04899ac60f4e66d4ac084c5e48dd2", null ],

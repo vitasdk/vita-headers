@@ -113,18 +113,18 @@ var group__SceSysmemKernel =
       [ "field_18", "group__SceSysmemKernel.html#ga911cacf212d42655f1976999b962228e", null ],
       [ "field_1C", "group__SceSysmemKernel.html#gad36b125dd74ea27cba809ea6ad8b1b3e", null ]
     ] ],
-    [ "SceKernelHeapCreateOpt.__unnamed55__", "group__SceSysmemKernel.html#unionSceKernelHeapCreateOpt_8____unnamed55____", [
+    [ "SceKernelHeapCreateOpt.__unnamed0__", "group__SceSysmemKernel.html#unionSceKernelHeapCreateOpt_8____unnamed0____", [
       [ "attr", "group__SceSysmemKernel.html#a815be97df65d6c4b510cd07189c5347a", null ],
       [ "uselock", "group__SceSysmemKernel.html#a0e89ffea0b7f9992d69a5da289b459f2", null ]
     ] ],
-    [ "SceObjectBase.__unnamed57__", "group__SceSysmemKernel.html#unionSceObjectBase_8____unnamed57____", [
+    [ "SceObjectBase.__unnamed0__", "group__SceSysmemKernel.html#unionSceObjectBase_8____unnamed0____", [
       [ "sce_reserved", "group__SceSysmemKernel.html#aac4035360db480080ff0dc75156911bf", null ]
     ] ],
-    [ "SceObjectBase.__unnamed57__.__unnamed59__", "group__SceSysmemKernel.html#structSceObjectBase_8____unnamed57_____8____unnamed59____", [
+    [ "SceObjectBase.__unnamed0__.__unnamed0__", "group__SceSysmemKernel.html#structSceObjectBase_8____unnamed0_____8____unnamed0____", [
       [ "object", "group__SceSysmemKernel.html#aa8cfde6331bd59eb2ac96f8911c4b666", null ],
       [ "sce_class", "group__SceSysmemKernel.html#af7777f3b54f4460aafd37131aaf6b40f", null ]
     ] ],
-    [ "SceGUIDKernelCreateOpt.__unnamed61__", "group__SceSysmemKernel.html#unionSceGUIDKernelCreateOpt_8____unnamed61____", [
+    [ "SceGUIDKernelCreateOpt.__unnamed0__", "group__SceSysmemKernel.html#unionSceGUIDKernelCreateOpt_8____unnamed0____", [
       [ "flags", "group__SceSysmemKernel.html#a4e5868d676cb634aa75b125a0f741abf", null ],
       [ "attr", "group__SceSysmemKernel.html#a815be97df65d6c4b510cd07189c5347a", null ]
     ] ],
@@ -574,8 +574,8 @@ var group__SceSysmemKernel =
     [ "SceKernelProcessContext::DACR", "group__SceSysmemKernel.html#gaec7a983b281841e13ecd97aa809ac8b3", null ],
     [ "SceKernelProcessContext::CONTEXTIDR", "group__SceSysmemKernel.html#gab060266067f3ff4fe795b1b6b6a8bde7", null ],
     [ "SceKernelHeapCreateOpt::size", "group__SceSysmemKernel.html#gaab384e9f3825bf13922da049bdd4fe41", null ],
-    [ "SceKernelHeapCreateOpt::@54::attr", "group__SceSysmemKernel.html#ga7b1a1945e0c0882f6a80b0a54144cfa6", null ],
-    [ "SceKernelHeapCreateOpt::@54::uselock", "group__SceSysmemKernel.html#ga37f345cb6997080599e287710af9b660", null ],
+    [ "SceKernelHeapCreateOpt::@267003164075245171021155141141326031036321050141::attr", "group__SceSysmemKernel.html#gaf48a31bdf5654f828c36e27ceefe1378", null ],
+    [ "SceKernelHeapCreateOpt::@267003164075245171021155141141326031036321050141::uselock", "group__SceSysmemKernel.html#ga5a5026ae71bdc709a4082376bd2dbab6", null ],
     [ "SceKernelHeapCreateOpt::field_8", "group__SceSysmemKernel.html#ga2f1ff5bf0360c2f0a974ace91fc865b9", null ],
     [ "SceKernelHeapCreateOpt::field_C", "group__SceSysmemKernel.html#ga7b292dc95eee9a8b66585a5a0d6be33f", null ],
     [ "SceKernelHeapCreateOpt::memtype", "group__SceSysmemKernel.html#gad6dd84e4cee080c1a26322836dea1fcc", null ],
@@ -598,12 +598,12 @@ var group__SceSysmemKernel =
     [ "SceClass::create_cb", "group__SceSysmemKernel.html#ga7f0b057df6a468552e814bac935bdc73", null ],
     [ "SceClass::destroy_cb", "group__SceSysmemKernel.html#gae6a63870cc76a7bdd96640ca3b9fa27b", null ],
     [ "SceClass::magic", "group__SceSysmemKernel.html#gadd2ecabbdab8fb70163cb898e4bc7d58", null ],
-    [ "SceObjectBase::@56::sce_reserved", "group__SceSysmemKernel.html#ga20ed01828324c112bdc36ae0dd2be3ce", null ],
-    [ "SceObjectBase::@56::@58::object", "group__SceSysmemKernel.html#ga183a4bc5a7e61e47d251d3d3d987c016", null ],
-    [ "SceObjectBase::@56::@58::sce_class", "group__SceSysmemKernel.html#ga57a4b0ebb9ddf3ec313b2c091b1e73d9", null ],
+    [ "SceObjectBase::@266070166147062106054024226323140246024106357056::sce_reserved", "group__SceSysmemKernel.html#ga4f130e4d366398a7509ae24d57e5d4fb", null ],
+    [ "SceObjectBase::@266070166147062106054024226323140246024106357056::@152213126275372110244337323173156330020225147103::object", "group__SceSysmemKernel.html#gadad082bdb418776301bdc79b0e5adbcb", null ],
+    [ "SceObjectBase::@266070166147062106054024226323140246024106357056::@152213126275372110244337323173156330020225147103::sce_class", "group__SceSysmemKernel.html#ga6e0589a30da14cea93d7de9408bcae74", null ],
     [ "SceObjectBase::data", "group__SceSysmemKernel.html#ga088c0524231333a142c6f800ebadb537", null ],
-    [ "SceGUIDKernelCreateOpt::@60::flags", "group__SceSysmemKernel.html#ga457c55777b5c7627e4921e28819e3169", null ],
-    [ "SceGUIDKernelCreateOpt::@60::attr", "group__SceSysmemKernel.html#ga5f61d63aeb1e3c4ea5adc8ac74381e82", null ],
+    [ "SceGUIDKernelCreateOpt::@361276065306344371267273171100226307031247060175::flags", "group__SceSysmemKernel.html#ga0e23034b92300210201d9cfa9da73ae6", null ],
+    [ "SceGUIDKernelCreateOpt::@361276065306344371267273171100226307031247060175::attr", "group__SceSysmemKernel.html#ga2e06480f587e37c55a7d36c1e6c21eca", null ],
     [ "SceGUIDKernelCreateOpt::field_4", "group__SceSysmemKernel.html#ga3b66ffe77b7b46b5cf57405476b27547", null ],
     [ "SceGUIDKernelCreateOpt::field_8", "group__SceSysmemKernel.html#ga89be9ffe320a0d97236e5550535b595b", null ],
     [ "SceGUIDKernelCreateOpt::pid", "group__SceSysmemKernel.html#ga01f5fdcba6387ac16a614d74a273530a", null ],

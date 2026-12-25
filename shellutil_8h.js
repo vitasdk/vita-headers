@@ -1,6 +1,6 @@
 var shellutil_8h =
 [
-    [ "SceShellUtilEventHandler", "group__SceShellSvcUser.html#ga07896b82d1034d756ebbc7d5046bb7d4", null ],
+    [ "SceShellUtilEventHandler", "group__SceShellSvcUser.html#ga46f00d029a29887350200647d5b14493", null ],
     [ "SceShellUtilLockType", "group__SceShellSvcUser.html#ga785a75673cf82d991dd9df9b245ff88d", [
       [ "SCE_SHELL_UTIL_LOCK_TYPE_PS_BTN", "group__SceShellSvcUser.html#gga785a75673cf82d991dd9df9b245ff88daed2da002d490e65d9c490df72a89db0a", null ],
       [ "SCE_SHELL_UTIL_LOCK_TYPE_QUICK_MENU", "group__SceShellSvcUser.html#gga785a75673cf82d991dd9df9b245ff88daa7285cebab1651086c9a9c9559d3139b", null ],

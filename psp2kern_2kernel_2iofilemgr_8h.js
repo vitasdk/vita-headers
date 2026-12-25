@@ -2,7 +2,7 @@ var psp2kern_2kernel_2iofilemgr_8h =
 [
     [ "ksceIoGetGUIDFdList", "group__SceIofilemgrKernel.html#ga070acc1bf9cf932cbbea17bdbf5eb44e", null ],
     [ "ksceIoGetPUIDFdList", "group__SceIofilemgrKernel.html#ga7830331102d8c2be40e37a949cb077db", null ],
-    [ "SceIoPathMappingFunc", "group__SceIofilemgrKernel.html#ga9782e04cf0d41fc606acca274f7f48ba", null ],
+    [ "SceIoPathMappingFunc", "group__SceIofilemgrKernel.html#ga61a1ade45317e0f4d0df8235a3ce1bda", null ],
     [ "SceIoMountEvent", "group__SceIofilemgrKernel.html#ga79aa552f2c05ef096de33b188af29fa7", [
       [ "SCE_IO_MOUNT_EVENT_MOUNTED", "group__SceIofilemgrKernel.html#gga79aa552f2c05ef096de33b188af29fa7a43fdc39b7998b6dbfa0f616474c078dc", null ],
       [ "SCE_IO_MOUNT_EVENT_UNMOUNTED", "group__SceIofilemgrKernel.html#gga79aa552f2c05ef096de33b188af29fa7a31b69e3cd53c72f0200069a382d6ab70", null ],

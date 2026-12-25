@@ -52,7 +52,7 @@ var group__SceThreadMgrUser =
     [ "SceKernelSystemInfo", "group__SceThreadMgrUser.html#structSceKernelSystemInfo", [
       [ "size", "group__SceThreadMgrUser.html#gaca9b7a54bfb3f435fa5c313dab75e19a", null ],
       [ "activeCpuMask", "group__SceThreadMgrUser.html#gad21516ffbe7f1acccb0834e7c6eeeed9", null ],
-      [ "cpuInfo", "group__SceThreadMgrUser.html#ga4b8250c49b115afa647787311504e2c9", null ]
+      [ "cpuInfo", "group__SceThreadMgrUser.html#ga0443d376a59f800b12a8ac8a9571f5ba", null ]
     ] ],
     [ "SceKernelTimerInfo", "group__SceThreadMgrUser.html#structSceKernelTimerInfo", [
       [ "size", "group__SceThreadMgrUser.html#gad92cc3b174764da25d14786de84c2d1d", null ],
@@ -71,7 +71,7 @@ var group__SceThreadMgrUser =
     ] ],
     [ "SceKernelThreadRunStatus", "group__SceThreadMgrUser.html#structSceKernelThreadRunStatus", [
       [ "size", "group__SceThreadMgrUser.html#gae5877005b3d0698e3d3ca53064b243b4", null ],
-      [ "cpuInfo", "group__SceThreadMgrUser.html#ga7452204b0d4fbc7499e7757a31836925", null ]
+      [ "cpuInfo", "group__SceThreadMgrUser.html#ga5ce457aa6fd0dd051b82ead7c640d17a", null ]
     ] ],
     [ "SceKernelThreadOptParam", "group__SceThreadMgrUser.html#structSceKernelThreadOptParam", [
       [ "size", "group__SceThreadMgrUser.html#gaee8d2288f7603805b4013c6524371aaf", null ],
@@ -199,6 +199,7 @@ var group__SceThreadMgrUser =
     [ "SCE_KERNEL_VFP_EXCP_IDC", "group__SceThreadMgrUser.html#gacfe9aedb03c7483fb9242d447e84d810", null ],
     [ "SCE_KERNEL_VFP_EXCP_QC", "group__SceThreadMgrUser.html#ga86f92b8cb4c5bb4d10965c46bba27b1d", null ],
     [ "SCE_KERNEL_VFP_EXCP_ALL", "group__SceThreadMgrUser.html#ga9a00e8f6f666651c1711f63b55defce8", null ],
+    [ "SceKernelChangeStackFunc", "group__SceThreadMgrUser.html#gaacbbe3a3618956e5cb1061d4efc62427", null ],
     [ "SceKernelThreadEntry", "group__SceThreadMgrUser.html#gaed1c8b50410fdccf5d5dc00563499662", null ],
     [ "SceKernelThreadEventHandler", "group__SceThreadMgrUser.html#gad99396d6f88687ec28fd3a0e5d43a954", null ],
     [ "SceKernelCallbackFunction", "group__SceThreadMgrUser.html#ga1466aebeba490fe29f9beb1adf84160e", null ],
@@ -416,6 +417,7 @@ var group__SceThreadMgrUser =
     [ "sceKernelGetThreadExitStatus", "group__SceThreadMgrUser.html#gaec2fd886c38bcabd121bf37b52a88a11", null ],
     [ "sceKernelCheckThreadStack", "group__SceThreadMgrUser.html#ga58fa38bffbe03d73b6a33a9df6623757", null ],
     [ "sceKernelGetThreadStackFreeSize", "group__SceThreadMgrUser.html#gafee4714c33cfa560511663e4110e1f9d", null ],
+    [ "sceKernelCallWithChangeStack", "group__SceThreadMgrUser.html#ga7111231514b3fa22eb4b08d9796b1bad", null ],
     [ "sceKernelGetThreadInfo", "group__SceThreadMgrUser.html#ga6bf8403f033a543d7c8a0a21e1153591", null ],
     [ "sceKernelGetThreadRunStatus", "group__SceThreadMgrUser.html#ga01b86d2c4e22ae44ff7dc9607196cc17", null ],
     [ "sceKernelGetThreadCpuAffinityMask", "group__SceThreadMgrUser.html#ga5de221c854aa569a479e29d22699ca35", null ],
@@ -482,10 +484,10 @@ var group__SceThreadMgrUser =
     [ "SceKernelRWLockInfo::numWriteWaitThreads", "group__SceThreadMgrUser.html#gabd51dc5a9f1a16d2e9734415424a014b", null ],
     [ "SceKernelSystemInfo::size", "group__SceThreadMgrUser.html#gaca9b7a54bfb3f435fa5c313dab75e19a", null ],
     [ "SceKernelSystemInfo::activeCpuMask", "group__SceThreadMgrUser.html#gad21516ffbe7f1acccb0834e7c6eeeed9", null ],
-    [ "SceKernelSystemInfo::@9::idleClock", "group__SceThreadMgrUser.html#ga1a3520dcb0fe3d687385fd714d34f078", null ],
-    [ "SceKernelSystemInfo::@9::comesOutOfIdleCount", "group__SceThreadMgrUser.html#ga683250ec755eb174f34edb66dc0a24c7", null ],
-    [ "SceKernelSystemInfo::@9::threadSwitchCount", "group__SceThreadMgrUser.html#ga669d7997f1d798a83acf62ed6f75f160", null ],
-    [ "SceKernelSystemInfo::cpuInfo", "group__SceThreadMgrUser.html#ga4b8250c49b115afa647787311504e2c9", null ],
+    [ "SceKernelSystemInfo::@174004352060113332324166334042316034332120061130::idleClock", "group__SceThreadMgrUser.html#ga6acfa009ccd579c4039ef98b8d82350f", null ],
+    [ "SceKernelSystemInfo::@174004352060113332324166334042316034332120061130::comesOutOfIdleCount", "group__SceThreadMgrUser.html#gacb741ef8a0e64ba7c4080c195d276c3d", null ],
+    [ "SceKernelSystemInfo::@174004352060113332324166334042316034332120061130::threadSwitchCount", "group__SceThreadMgrUser.html#ga5d7eea9f23c43b766763ee1416e843ec", null ],
+    [ "SceKernelSystemInfo::cpuInfo", "group__SceThreadMgrUser.html#ga0443d376a59f800b12a8ac8a9571f5ba", null ],
     [ "SceKernelTimerInfo::size", "group__SceThreadMgrUser.html#gad92cc3b174764da25d14786de84c2d1d", null ],
     [ "SceKernelTimerInfo::timer_id", "group__SceThreadMgrUser.html#ga6569779f62a5b7c61d950a8d61831a56", null ],
     [ "SceKernelTimerInfo::name", "group__SceThreadMgrUser.html#gaf5bcd4d754b86eb6e57b5b0bad29f441", null ],
@@ -500,10 +502,10 @@ var group__SceThreadMgrUser =
     [ "SceKernelTimerInfo::num_wait_threads", "group__SceThreadMgrUser.html#ga955b4fe4291b6cde33b8a7a4406daab7", null ],
     [ "SceKernelTimerInfo::reserved", "group__SceThreadMgrUser.html#ga85ba559d8dd0e41f4f9f4451b2d5c664", null ],
     [ "SceKernelThreadRunStatus::size", "group__SceThreadMgrUser.html#gae5877005b3d0698e3d3ca53064b243b4", null ],
-    [ "SceKernelThreadRunStatus::@17::processId", "group__SceThreadMgrUser.html#gaee6d1191cc8e5a2e1b88b9f4da6929c9", null ],
-    [ "SceKernelThreadRunStatus::@17::threadId", "group__SceThreadMgrUser.html#ga4e5079e8e67481b57e0498611fa39c12", null ],
-    [ "SceKernelThreadRunStatus::@17::priority", "group__SceThreadMgrUser.html#ga7864e15bdaa9199f4d22741a3b60f2cb", null ],
-    [ "SceKernelThreadRunStatus::cpuInfo", "group__SceThreadMgrUser.html#ga7452204b0d4fbc7499e7757a31836925", null ],
+    [ "SceKernelThreadRunStatus::@300210360052062221234275216215223214322157136254::processId", "group__SceThreadMgrUser.html#ga40cc58f12f20c12ba96e2f23b0d4351f", null ],
+    [ "SceKernelThreadRunStatus::@300210360052062221234275216215223214322157136254::threadId", "group__SceThreadMgrUser.html#ga2777106cec6919195d715e94b69b8e5d", null ],
+    [ "SceKernelThreadRunStatus::@300210360052062221234275216215223214322157136254::priority", "group__SceThreadMgrUser.html#ga104e206bdfd4fc4f80a90442d55e8fc6", null ],
+    [ "SceKernelThreadRunStatus::cpuInfo", "group__SceThreadMgrUser.html#ga5ce457aa6fd0dd051b82ead7c640d17a", null ],
     [ "SceKernelThreadOptParam::size", "group__SceThreadMgrUser.html#gaee8d2288f7603805b4013c6524371aaf", null ],
     [ "SceKernelThreadOptParam::attr", "group__SceThreadMgrUser.html#gad6109acea2165b5e33b0d06897e210ee", null ],
     [ "SceKernelThreadOptParam::kStackMemType", "group__SceThreadMgrUser.html#ga2b0d9b687743352065ac00325c59c8c2", null ],

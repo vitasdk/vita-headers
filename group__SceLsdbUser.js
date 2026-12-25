@@ -194,7 +194,7 @@ var group__SceLsdbUser =
     ] ],
     [ "SceLsdbValue", "group__SceLsdbUser.html#structSceLsdbValue", [
       [ "type", "group__SceLsdbUser.html#ga757b78f41929d1412f154d4be7e56a53", null ],
-      [ "data", "group__SceLsdbUser.html#ga808970320096d6611fd36541ac6733e2", null ]
+      [ "data", "group__SceLsdbUser.html#ga28e400264ea5d29f4bbd7576da741109", null ]
     ] ],
     [ "SceLsdbValueArray", "group__SceLsdbUser.html#structSceLsdbValueArray", [
       [ "data", "group__SceLsdbUser.html#ga22c37b6c062cdf8ba9231522e9d88051", null ],
@@ -1150,9 +1150,9 @@ var group__SceLsdbUser =
     [ "last_modified_time", "group__SceLsdbUser.html#ga48e7af655d8fa649d14c0b7e74f966ce", null ],
     [ "size", "group__SceLsdbUser.html#ga318cc63d979387c711a064d4e56f1132", null ],
     [ "SceLsdbValue::type", "group__SceLsdbUser.html#ga757b78f41929d1412f154d4be7e56a53", null ],
-    [ "SceLsdbValue::@10::int64", "group__SceLsdbUser.html#gaa920a7f71f2608bc32022cebbaf123e1", null ],
-    [ "SceLsdbValue::@10::string", "group__SceLsdbUser.html#gab8c03ee1e138442c45c92f692bdc2fb4", null ],
-    [ "SceLsdbValue::data", "group__SceLsdbUser.html#ga808970320096d6611fd36541ac6733e2", null ],
+    [ "SceLsdbValue::@012370145047262272241257311163330063376243255207::int64", "group__SceLsdbUser.html#ga39bb51ad00764cbbf62ddca328204981", null ],
+    [ "SceLsdbValue::@012370145047262272241257311163330063376243255207::string", "group__SceLsdbUser.html#gaf744d7ae46152a7c7bda2cd9167e9f4d", null ],
+    [ "SceLsdbValue::data", "group__SceLsdbUser.html#ga28e400264ea5d29f4bbd7576da741109", null ],
     [ "SceLsdbValueArray::data", "group__SceLsdbUser.html#ga22c37b6c062cdf8ba9231522e9d88051", null ],
     [ "SceLsdbValueArray::count", "group__SceLsdbUser.html#gaf9a340ee18b38327f037b0a837cbcccf", null ],
     [ "SceLsdbValueArray::capacity", "group__SceLsdbUser.html#gabb399c0a21ea1ca805496dfcccd4b096", null ],

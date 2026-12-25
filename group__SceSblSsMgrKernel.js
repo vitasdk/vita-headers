@@ -35,10 +35,10 @@ var group__SceSblSsMgrKernel =
       [ "state", "group__SceSblSsMgrKernel.html#ga3e89a6e2de997e8d0065120dce4b76ae", null ],
       [ "length", "group__SceSblSsMgrKernel.html#ga2b1958105c141f61a87b7da7b2f15d1e", null ]
     ] ],
-    [ "SceConsoleId.__unnamed19__", "group__SceSblSsMgrKernel.html#unionSceConsoleId_8____unnamed19____", [
+    [ "SceConsoleId.__unnamed0__", "group__SceSblSsMgrKernel.html#unionSceConsoleId_8____unnamed0____", [
       [ "chassis_check", "group__SceSblSsMgrKernel.html#a2c394724eaf57f33e78e696122299397", null ]
     ] ],
-    [ "SceConsoleId.__unnamed19__.__unnamed21__", "group__SceSblSsMgrKernel.html#structSceConsoleId_8____unnamed19_____8____unnamed21____", [
+    [ "SceConsoleId.__unnamed0__.__unnamed0__", "group__SceSblSsMgrKernel.html#structSceConsoleId_8____unnamed0_____8____unnamed0____", [
       [ "unk2", "group__SceSblSsMgrKernel.html#a4e8a43f83c5d21f5b23ea91624d1f81b", null ],
       [ "factory_code", "group__SceSblSsMgrKernel.html#a27bbce9d78058b092995cd55f3c8792b", null ]
     ] ],
@@ -139,9 +139,9 @@ var group__SceSblSsMgrKernel =
     [ "SceConsoleId::company_code", "group__SceSblSsMgrKernel.html#ga63c28890ce8009cc1b7a88989046f4f1", null ],
     [ "SceConsoleId::product_code", "group__SceSblSsMgrKernel.html#gace41719ef5b2885bf73a0d8b2fa28b83", null ],
     [ "SceConsoleId::product_sub_code", "group__SceSblSsMgrKernel.html#gac787bc12015f3e126fb96056e1764e27", null ],
-    [ "SceConsoleId::@18::@20::unk2", "group__SceSblSsMgrKernel.html#ga70df24fb46f18c379979ceba78a50a2c", null ],
-    [ "SceConsoleId::@18::@20::factory_code", "group__SceSblSsMgrKernel.html#gacd4df5505149bace1fcdab67491984f6", null ],
-    [ "SceConsoleId::@18::chassis_check", "group__SceSblSsMgrKernel.html#ga39cd3d57082a712304575b7e2637997e", null ],
+    [ "SceConsoleId::@223156327102101164315124017366356156252145122125::@014347244346034306047211344037123121341220316243::unk2", "group__SceSblSsMgrKernel.html#gab4044d640c5f550574d0d473b8fa24fa", null ],
+    [ "SceConsoleId::@223156327102101164315124017366356156252145122125::@014347244346034306047211344037123121341220316243::factory_code", "group__SceSblSsMgrKernel.html#ga25378ab34c39c3e4e0c2780ded262003", null ],
+    [ "SceConsoleId::@223156327102101164315124017366356156252145122125::chassis_check", "group__SceSblSsMgrKernel.html#gad58d689314d3ce1f86a5b8a3287d38a3", null ],
     [ "SceConsoleId::unk3", "group__SceSblSsMgrKernel.html#gacde80f237c93b5d59dda83924c7d8146", null ],
     [ "ScePsCode::company_code", "group__SceSblSsMgrKernel.html#gaa94a2bdaff8d33b772b83df2487561c2", null ],
     [ "ScePsCode::product_code", "group__SceSblSsMgrKernel.html#ga36d2717bcff65be34b54ec519c19a4f2", null ],

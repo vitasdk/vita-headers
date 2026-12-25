@@ -1,5 +1,6 @@
 var kernel_2threadmgr_2thread_8h =
 [
+    [ "SceKernelChangeStackFunc", "group__SceThreadMgrUser.html#gaacbbe3a3618956e5cb1061d4efc62427", null ],
     [ "sceKernelCreateThread", "group__SceThreadMgrUser.html#ga5dde78a982dcc0f00a6c93372ead9ea8", null ],
     [ "sceKernelDeleteThread", "group__SceThreadMgrUser.html#ga5ca67bdd8f53d50a169befe55b0c9684", null ],
     [ "sceKernelStartThread", "group__SceThreadMgrUser.html#gaa3b54986929bad87d48b5c4d11b8678e", null ],
@@ -15,6 +16,7 @@ var kernel_2threadmgr_2thread_8h =
     [ "sceKernelGetThreadExitStatus", "group__SceThreadMgrUser.html#gaec2fd886c38bcabd121bf37b52a88a11", null ],
     [ "sceKernelCheckThreadStack", "group__SceThreadMgrUser.html#ga58fa38bffbe03d73b6a33a9df6623757", null ],
     [ "sceKernelGetThreadStackFreeSize", "group__SceThreadMgrUser.html#gafee4714c33cfa560511663e4110e1f9d", null ],
+    [ "sceKernelCallWithChangeStack", "group__SceThreadMgrUser.html#ga7111231514b3fa22eb4b08d9796b1bad", null ],
     [ "sceKernelGetThreadInfo", "group__SceThreadMgrUser.html#ga6bf8403f033a543d7c8a0a21e1153591", null ],
     [ "sceKernelGetThreadRunStatus", "group__SceThreadMgrUser.html#ga01b86d2c4e22ae44ff7dc9607196cc17", null ],
     [ "sceKernelGetThreadCpuAffinityMask", "group__SceThreadMgrUser.html#ga5de221c854aa569a479e29d22699ca35", null ],

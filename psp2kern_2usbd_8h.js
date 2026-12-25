@@ -28,7 +28,7 @@ var psp2kern_2usbd_8h =
     [ "ksceUsbdGetInterfaceStatus", "group__SceUsbdKernel.html#gac0145e7ce71829c6ed9db7d3d22fae91", null ],
     [ "ksceUsbdGetEndpointStatus", "group__SceUsbdKernel.html#ga0f776245223b3ddc4095444ba2ef0bf3", null ],
     [ "ksceUsbdSetAddress", "group__SceUsbdKernel.html#ga4d5bc9e075995a3a131b11545fbc5580", null ],
-    [ "ksceUsbdSetConfiguration", "group__SceUsbdKernel.html#gad5902f17a3525525af17b02cdcd5b404", null ],
+    [ "ksceUsbdSetConfiguration", "group__SceUsbdKernel.html#ga41f2a8a4055ad40ad3f06a299805e075", null ],
     [ "ksceUsbdSetDeviceDescriptor", "group__SceUsbdKernel.html#ga64a0e58e9c039e7e8fb42e551fdcf577", null ],
     [ "ksceUsbdSetInterfaceDescriptor", "group__SceUsbdKernel.html#ga0282990c63944c78cc2905f453c49af4", null ],
     [ "ksceUsbdSetEndpointDescriptor", "group__SceUsbdKernel.html#ga39b55e4cace81077a4b45d49592d3e00", null ],

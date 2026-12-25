@@ -21,7 +21,7 @@ var group__SceThreadMgrKernel =
       [ "fpscr", "group__SceThreadMgrKernel.html#ga11e6355ee088edba32febd8443e2f06e", null ]
     ] ],
     [ "SceThreadCpuRegisters", "group__SceThreadMgrKernel.html#structSceThreadCpuRegisters", [
-      [ "SCE_DEPRECATED_EX", "group__SceThreadMgrKernel.html#ga0d3cdede63c31d8c5141dcb87387187d", null ]
+      [ "SCE_DEPRECATED_EX", "group__SceThreadMgrKernel.html#ga00677537c33f96bd567f7a882937b9fe", null ]
     ] ],
     [ "SceKernelThreadContextInfo", "group__SceThreadMgrKernel.html#structSceKernelThreadContextInfo", [
       [ "process_id", "group__SceThreadMgrKernel.html#gafccf2adbdb8dacbcada606259dd1601c", null ],
@@ -75,7 +75,7 @@ var group__SceThreadMgrKernel =
     [ "SceThreadCpuRegisters.SCE_DEPRECATED_EX", "group__SceThreadMgrKernel.html#unionSceThreadCpuRegisters_8SCE__DEPRECATED__EX", [
       [ "entry", "group__SceThreadMgrKernel.html#a994cce08021646607d9a688b2be55f88", null ]
     ] ],
-    [ "SceThreadCpuRegisters.SCE_DEPRECATED_EX.__unnamed65__", "group__SceThreadMgrKernel.html#structSceThreadCpuRegisters_8SCE__DEPRECATED__EX_8____unnamed65____", [
+    [ "SceThreadCpuRegisters.SCE_DEPRECATED_EX.__unnamed0__", "group__SceThreadMgrKernel.html#structSceThreadCpuRegisters_8SCE__DEPRECATED__EX_8____unnamed0____", [
       [ "user", "group__SceThreadMgrKernel.html#aee11cbb19052e40b07aac0ca060c23ee", null ],
       [ "kernel", "group__SceThreadMgrKernel.html#a50484c19f1afdaf3841a0d821ed393d2", null ]
     ] ],
@@ -205,10 +205,10 @@ var group__SceThreadMgrKernel =
     [ "SceArmCpuRegisters::pc", "group__SceThreadMgrKernel.html#ga5c3649cc65611b0a6c51396730417b1b", null ],
     [ "SceArmCpuRegisters::cpsr", "group__SceThreadMgrKernel.html#ga4beae3639dec473ac3f411b6c5341757", null ],
     [ "SceArmCpuRegisters::fpscr", "group__SceThreadMgrKernel.html#ga11e6355ee088edba32febd8443e2f06e", null ],
-    [ "SceThreadCpuRegisters::@63::@64::user", "group__SceThreadMgrKernel.html#ga101b5cf7d783e1f29f51f26d2eb40cda", null ],
-    [ "SceThreadCpuRegisters::@63::@64::kernel", "group__SceThreadMgrKernel.html#ga3986f6c728698a5e27ac7098b62da3df", null ],
-    [ "SceThreadCpuRegisters::@63::entry", "group__SceThreadMgrKernel.html#gaa33acf58d904325481d03e2da1574f04", null ],
-    [ "SceThreadCpuRegisters::SCE_DEPRECATED_EX", "group__SceThreadMgrKernel.html#ga0d3cdede63c31d8c5141dcb87387187d", null ],
+    [ "SceThreadCpuRegisters::@145377120133064167330371053307106323160155065275::@103254306217263103201047337234232177052041100346::user", "group__SceThreadMgrKernel.html#ga4b647051e5da8dc5985393b0d1087a3f", null ],
+    [ "SceThreadCpuRegisters::@145377120133064167330371053307106323160155065275::@103254306217263103201047337234232177052041100346::kernel", "group__SceThreadMgrKernel.html#gab15f09a47793ea7fcf3d5bb59427fcad", null ],
+    [ "SceThreadCpuRegisters::@145377120133064167330371053307106323160155065275::entry", "group__SceThreadMgrKernel.html#ga922cce636e26db62a4a0e359942fb0b3", null ],
+    [ "SceThreadCpuRegisters::SCE_DEPRECATED_EX", "group__SceThreadMgrKernel.html#ga00677537c33f96bd567f7a882937b9fe", null ],
     [ "SceKernelThreadContextInfo::process_id", "group__SceThreadMgrKernel.html#gafccf2adbdb8dacbcada606259dd1601c", null ],
     [ "SceKernelThreadContextInfo::thread_id", "group__SceThreadMgrKernel.html#gaf178ee5c990b003cb91a912270f840ac", null ],
     [ "SceKernelFaultingProcessInfo::pid", "group__SceThreadMgrKernel.html#ga89e64d6ac24543f31f7645081269ed42", null ],

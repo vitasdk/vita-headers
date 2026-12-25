@@ -134,45 +134,45 @@ var group__SceModulemgrKernel =
       [ "library_shims_count", "group__SceModulemgrKernel.html#gaae663c51cfdb51ce06c169a2a9f399b7", null ],
       [ "library_shims", "group__SceModulemgrKernel.html#gad2c165bcbf4ad70a17ae64f698fc35b2", null ]
     ] ],
-    [ "SceKernelModuleLibraryInfo.__unnamed14__", "group__SceModulemgrKernel.html#unionSceKernelModuleLibraryInfo_8____unnamed14____", [
+    [ "SceKernelModuleLibraryInfo.__unnamed0__", "group__SceModulemgrKernel.html#unionSceKernelModuleLibraryInfo_8____unnamed0____", [
       [ "client_count", "group__SceModulemgrKernel.html#a043e7fc0da2d669b44a9ded5e39ff4f9", null ],
       [ "number_of_imported", "group__SceModulemgrKernel.html#a3af90c17dda7f3bffb328792969b58de", null ]
     ] ],
-    [ "SceKernelModuleLibraryInfo.__unnamed16__", "group__SceModulemgrKernel.html#unionSceKernelModuleLibraryInfo_8____unnamed16____", [
+    [ "SceKernelModuleLibraryInfo.__unnamed1__", "group__SceModulemgrKernel.html#unionSceKernelModuleLibraryInfo_8____unnamed1____", [
       [ "owner_module_id", "group__SceModulemgrKernel.html#a78e9b8850335ef9f1ddeca203e4db14d", null ],
       [ "modid2", "group__SceModulemgrKernel.html#aabb7f3ba0868573ce18b3d31ace88da2", null ]
     ] ],
-    [ "SceKernelSegmentInfo2.__unnamed37__", "group__SceModulemgrKernel.html#unionSceKernelSegmentInfo2_8____unnamed37____", [
+    [ "SceKernelSegmentInfo2.__unnamed0__", "group__SceModulemgrKernel.html#unionSceKernelSegmentInfo2_8____unnamed0____", [
       [ "alignment", "group__SceModulemgrKernel.html#a5a159214b169da90d96590d47fff379e", null ],
       [ "unk_10", "group__SceModulemgrKernel.html#a4390f9ec68826db1d065a6dbce903b0a", null ]
     ] ],
-    [ "SceKernelModuleListInfo.__unnamed39__", "group__SceModulemgrKernel.html#unionSceKernelModuleListInfo_8____unnamed39____", [
+    [ "SceKernelModuleListInfo.__unnamed0__", "group__SceModulemgrKernel.html#unionSceKernelModuleListInfo_8____unnamed0____", [
       [ "unk10", "group__SceModulemgrKernel.html#a617fd78133fa199c7be17236b188a6ef", null ]
     ] ],
-    [ "SceKernelModuleListInfo.__unnamed39__.__unnamed43__", "group__SceModulemgrKernel.html#structSceKernelModuleListInfo_8____unnamed39_____8____unnamed43____", [
+    [ "SceKernelModuleListInfo.__unnamed0__.__unnamed0__", "group__SceModulemgrKernel.html#structSceKernelModuleListInfo_8____unnamed0_____8____unnamed0____", [
       [ "module_type", "group__SceModulemgrKernel.html#a82bd5515db7cf110e739c56930246fe4", null ],
       [ "reserved_0x11", "group__SceModulemgrKernel.html#adef56a28592f877a22f9ccb2be285277", null ],
       [ "module_flags", "group__SceModulemgrKernel.html#a64a510b49ba668208661e4d31bf97584", null ]
     ] ],
-    [ "SceKernelModuleListInfo.__unnamed41__", "group__SceModulemgrKernel.html#unionSceKernelModuleListInfo_8____unnamed41____", [
+    [ "SceKernelModuleListInfo.__unnamed1__", "group__SceModulemgrKernel.html#unionSceKernelModuleListInfo_8____unnamed1____", [
       [ "seg1", "group__SceModulemgrKernel.html#a67585038e06bfda21c80b2e1436b03ba", null ],
       [ "seg2", "group__SceModulemgrKernel.html#a3645a8abc4d23808538a8adab64b1e69", null ],
       [ "seg3", "group__SceModulemgrKernel.html#aaa34765b856598693c922657ae722e96", null ],
       [ "seg4", "group__SceModulemgrKernel.html#af60d4997e1f8dd33e4d84d32633dc51a", null ]
     ] ],
-    [ "SceKernelModuleListInfo.__unnamed41__.seg1", "group__SceModulemgrKernel.html#structSceKernelModuleListInfo_8____unnamed41_____8seg1", [
+    [ "SceKernelModuleListInfo.__unnamed1__.seg1", "group__SceModulemgrKernel.html#structSceKernelModuleListInfo_8____unnamed1_____8seg1", [
       [ "SegmentInfo", "group__SceModulemgrKernel.html#ab2ea517deee80a659239ed2180e71b31", null ],
       [ "addr", "group__SceModulemgrKernel.html#a1d39d251c1e02379010c231d4ed0d060", null ]
     ] ],
-    [ "SceKernelModuleListInfo.__unnamed41__.seg2", "group__SceModulemgrKernel.html#structSceKernelModuleListInfo_8____unnamed41_____8seg2", [
+    [ "SceKernelModuleListInfo.__unnamed1__.seg2", "group__SceModulemgrKernel.html#structSceKernelModuleListInfo_8____unnamed1_____8seg2", [
       [ "SegmentInfo", "group__SceModulemgrKernel.html#a32e7af6b2887291ddc6cc86fd4c15d06", null ],
       [ "addr", "group__SceModulemgrKernel.html#a1d39d251c1e02379010c231d4ed0d060", null ]
     ] ],
-    [ "SceKernelModuleListInfo.__unnamed41__.seg3", "group__SceModulemgrKernel.html#structSceKernelModuleListInfo_8____unnamed41_____8seg3", [
+    [ "SceKernelModuleListInfo.__unnamed1__.seg3", "group__SceModulemgrKernel.html#structSceKernelModuleListInfo_8____unnamed1_____8seg3", [
       [ "SegmentInfo", "group__SceModulemgrKernel.html#a5c311bf4bbf864b9e5221f8bb7ad7b1c", null ],
       [ "addr", "group__SceModulemgrKernel.html#a1d39d251c1e02379010c231d4ed0d060", null ]
     ] ],
-    [ "SceKernelModuleListInfo.__unnamed41__.seg4", "group__SceModulemgrKernel.html#structSceKernelModuleListInfo_8____unnamed41_____8seg4", [
+    [ "SceKernelModuleListInfo.__unnamed1__.seg4", "group__SceModulemgrKernel.html#structSceKernelModuleListInfo_8____unnamed1_____8seg4", [
       [ "SegmentInfo", "group__SceModulemgrKernel.html#a1941c80dffe70ba6617e2f8bf5319da3", null ],
       [ "addr", "group__SceModulemgrKernel.html#a1d39d251c1e02379010c231d4ed0d060", null ]
     ] ],
@@ -340,25 +340,25 @@ var group__SceModulemgrKernel =
     [ "SceKernelModuleLibraryInfo::unk_0x14", "group__SceModulemgrKernel.html#ga9a2b4e85cf89aa23c5a312a28743707e", null ],
     [ "SceKernelModuleLibraryInfo::unk_0x16", "group__SceModulemgrKernel.html#ga82af56a55224c2c02ff8a311dd58e73a", null ],
     [ "SceKernelModuleLibraryInfo::library_name", "group__SceModulemgrKernel.html#ga2b96226199ff8e269453e03e9ca2a1ad", null ],
-    [ "SceKernelModuleLibraryInfo::@13::client_count", "group__SceModulemgrKernel.html#gad97184b09a3b8f57309e0c9926ded99a", null ],
-    [ "SceKernelModuleLibraryInfo::@13::number_of_imported", "group__SceModulemgrKernel.html#ga07657a62756265db70db0c3916b39c90", null ],
-    [ "SceKernelModuleLibraryInfo::@15::owner_module_id", "group__SceModulemgrKernel.html#gaf1400d0ec1149a82bbc4f65e75796f17", null ],
-    [ "SceKernelModuleLibraryInfo::@15::modid2", "group__SceModulemgrKernel.html#ga2d08b7700eabef27265d197fd4c7c435", null ],
+    [ "SceKernelModuleLibraryInfo::@320231017076260035040311025274321207256175074275::client_count", "group__SceModulemgrKernel.html#ga1685c635e6bc99790bb47510b373637b", null ],
+    [ "SceKernelModuleLibraryInfo::@320231017076260035040311025274321207256175074275::number_of_imported", "group__SceModulemgrKernel.html#ga8f5d0d16be5961c86aed695353fc425c", null ],
+    [ "SceKernelModuleLibraryInfo::@257325002011114171231220366273334240006053033266::owner_module_id", "group__SceModulemgrKernel.html#ga4d7351220904c84c0cbc32760b5861c8", null ],
+    [ "SceKernelModuleLibraryInfo::@257325002011114171231220366273334240006053033266::modid2", "group__SceModulemgrKernel.html#gaf3f0b6ed525829d507f7ed44cb10a807", null ],
     [ "SceKernelModuleName::s", "group__SceModulemgrKernel.html#ga7d2a26aa2446ce4ef585130a33319abb", null ],
     [ "SceKernelSegmentInfo2::size", "group__SceModulemgrKernel.html#ga10dcc8d019fe1d1066a466a2413f8924", null ],
     [ "SceKernelSegmentInfo2::perm", "group__SceModulemgrKernel.html#ga38608326581f2260e3524b62908ea37e", null ],
     [ "SceKernelSegmentInfo2::vaddr", "group__SceModulemgrKernel.html#ga6b68bfaa815bf73f6093528149ade5e8", null ],
     [ "SceKernelSegmentInfo2::memsz", "group__SceModulemgrKernel.html#gaca5e4ed2901bb46dee58a48710fe77f2", null ],
-    [ "SceKernelSegmentInfo2::@36::alignment", "group__SceModulemgrKernel.html#ga6f86a6720e17d5551d791c6ac76876ac", null ],
-    [ "SceKernelSegmentInfo2::@36::unk_10", "group__SceModulemgrKernel.html#gaa2628aed7ff01f9e57ec9856cb6b2472", null ],
+    [ "SceKernelSegmentInfo2::@217124334255155275340217044375113253366347126031::alignment", "group__SceModulemgrKernel.html#ga26a46a5f765d8bf05225a9daffacadbe", null ],
+    [ "SceKernelSegmentInfo2::@217124334255155275340217044375113253366347126031::unk_10", "group__SceModulemgrKernel.html#gafc4ae681933188512bc19be40c199f30", null ],
     [ "SceKernelModuleListInfo::size", "group__SceModulemgrKernel.html#ga4ba57c05735e9d60007a3d4c500d38be", null ],
     [ "SceKernelModuleListInfo::modid", "group__SceModulemgrKernel.html#ga78c30cde99866a3a100cc7f15fcd284c", null ],
     [ "SceKernelModuleListInfo::version", "group__SceModulemgrKernel.html#ga4edaa4795fc664ed59ba76154801dbb7", null ],
     [ "SceKernelModuleListInfo::module_version", "group__SceModulemgrKernel.html#ga796edd94411b64ed79f569f6dc61ac20", null ],
-    [ "SceKernelModuleListInfo::@38::unk10", "group__SceModulemgrKernel.html#gac3c076d4ee405bda1df3d24fbbeb7165", null ],
-    [ "SceKernelModuleListInfo::@38::@42::module_type", "group__SceModulemgrKernel.html#ga3b55af7d4b0ecd06f12a6035fc3dba23", null ],
-    [ "SceKernelModuleListInfo::@38::@42::reserved_0x11", "group__SceModulemgrKernel.html#ga6258fa83ef789fe66cd8e9225bedd6cf", null ],
-    [ "SceKernelModuleListInfo::@38::@42::module_flags", "group__SceModulemgrKernel.html#ga6769eec8ba7ee11c963a74379cd86001", null ],
+    [ "SceKernelModuleListInfo::@056137137206020272101165176113377057334044003033::unk10", "group__SceModulemgrKernel.html#ga6130cec5a1f4e8f240bbabb09879f5c1", null ],
+    [ "SceKernelModuleListInfo::@056137137206020272101165176113377057334044003033::@270003264057212101053235057042026241100323051003::module_type", "group__SceModulemgrKernel.html#gaf2aeca4860478cfbeb3493c997fc0c2d", null ],
+    [ "SceKernelModuleListInfo::@056137137206020272101165176113377057334044003033::@270003264057212101053235057042026241100323051003::reserved_0x11", "group__SceModulemgrKernel.html#gae7c4513c8d374076c7e60f8ec086ddbf", null ],
+    [ "SceKernelModuleListInfo::@056137137206020272101165176113377057334044003033::@270003264057212101053235057042026241100323051003::module_flags", "group__SceModulemgrKernel.html#gaa369803f1874a74b649969fdbe659b9c", null ],
     [ "SceKernelModuleListInfo::unk14", "group__SceModulemgrKernel.html#ga3423361e50052ab0fcce0069f5b3f0e8", null ],
     [ "SceKernelModuleListInfo::unk18", "group__SceModulemgrKernel.html#gaa26fe67710ecc4185074760a6c1dd32e", null ],
     [ "SceKernelModuleListInfo::unk1C", "group__SceModulemgrKernel.html#gab71201334ba57524fb09346f0591168f", null ],
@@ -368,18 +368,18 @@ var group__SceModulemgrKernel =
     [ "SceKernelModuleListInfo::unk44", "group__SceModulemgrKernel.html#ga5e86911af69172a33bb2ba42a50bb977", null ],
     [ "SceKernelModuleListInfo::nid", "group__SceModulemgrKernel.html#ga333f8e0a47b5b17690d3863c4aaafded", null ],
     [ "SceKernelModuleListInfo::segments_num", "group__SceModulemgrKernel.html#gaf96012dbd791f42a2cf0bfba78af7927", null ],
-    [ "SceKernelModuleListInfo::@40::@44::SegmentInfo", "group__SceModulemgrKernel.html#ga0b688b5ce66beeebe67a795f69b5de9c", null ],
-    [ "SceKernelModuleListInfo::@40::@44::addr", "group__SceModulemgrKernel.html#ga005bd360ca45938ce12ca94f8157d207", null ],
-    [ "SceKernelModuleListInfo::@40::seg1", "group__SceModulemgrKernel.html#ga9148f2a24e104618718f7f1122241ebb", null ],
-    [ "SceKernelModuleListInfo::@40::@45::SegmentInfo", "group__SceModulemgrKernel.html#ga3c0797d368883488c63998453ba8979c", null ],
-    [ "SceKernelModuleListInfo::@40::@45::addr", "group__SceModulemgrKernel.html#ga4a2b522600ea9f55c782c8ab3a6b6d0f", null ],
-    [ "SceKernelModuleListInfo::@40::seg2", "group__SceModulemgrKernel.html#ga4f8e53d7a12e8bfb30c86655f0211440", null ],
-    [ "SceKernelModuleListInfo::@40::@46::SegmentInfo", "group__SceModulemgrKernel.html#gab5b263e0ab87496408d504b19115e05e", null ],
-    [ "SceKernelModuleListInfo::@40::@46::addr", "group__SceModulemgrKernel.html#ga53a9c7ddc35ff8c00087a9538d9ed950", null ],
-    [ "SceKernelModuleListInfo::@40::seg3", "group__SceModulemgrKernel.html#gac42fb8c71330185a1da597e21883b2a9", null ],
-    [ "SceKernelModuleListInfo::@40::@47::SegmentInfo", "group__SceModulemgrKernel.html#gacfe07ea50416b26c0e51f129d1eee7f8", null ],
-    [ "SceKernelModuleListInfo::@40::@47::addr", "group__SceModulemgrKernel.html#ga88574aeb7757f4f28fcae62a8827652b", null ],
-    [ "SceKernelModuleListInfo::@40::seg4", "group__SceModulemgrKernel.html#gaf80065b099a7ff6ac3d3510d143cabda", null ],
+    [ "SceKernelModuleListInfo::@172026136004101112155336350171365006100313134063::@037142234330207342064207364220066107233110031272::SegmentInfo", "group__SceModulemgrKernel.html#ga7a654b62a2b746824a78aa1ada42ca2a", null ],
+    [ "SceKernelModuleListInfo::@172026136004101112155336350171365006100313134063::@037142234330207342064207364220066107233110031272::addr", "group__SceModulemgrKernel.html#ga592228d8c7eca4be6926e86bb8c6971e", null ],
+    [ "SceKernelModuleListInfo::@172026136004101112155336350171365006100313134063::seg1", "group__SceModulemgrKernel.html#gaf54aabcebeb7fcdb55b654b8f284d4d4", null ],
+    [ "SceKernelModuleListInfo::@172026136004101112155336350171365006100313134063::@346036014050007371204267152225372035276224110074::SegmentInfo", "group__SceModulemgrKernel.html#gaf0e4db0589f183f8a68adfe3f6bb0d44", null ],
+    [ "SceKernelModuleListInfo::@172026136004101112155336350171365006100313134063::@346036014050007371204267152225372035276224110074::addr", "group__SceModulemgrKernel.html#ga4d20cb5a7775e07e6e91e69e27df3a41", null ],
+    [ "SceKernelModuleListInfo::@172026136004101112155336350171365006100313134063::seg2", "group__SceModulemgrKernel.html#ga92800509326666a985eebf652602f2e9", null ],
+    [ "SceKernelModuleListInfo::@172026136004101112155336350171365006100313134063::@257110206115066262370170101000237017162316107343::SegmentInfo", "group__SceModulemgrKernel.html#ga6acacce26373f21253ecb72d3e5dbb2c", null ],
+    [ "SceKernelModuleListInfo::@172026136004101112155336350171365006100313134063::@257110206115066262370170101000237017162316107343::addr", "group__SceModulemgrKernel.html#gabb7b91e605b24249349cec8c2745c8ff", null ],
+    [ "SceKernelModuleListInfo::@172026136004101112155336350171365006100313134063::seg3", "group__SceModulemgrKernel.html#ga9e16b0301e034b6528a77e8f7797ef95", null ],
+    [ "SceKernelModuleListInfo::@172026136004101112155336350171365006100313134063::@364355135266112253252267063141240342165000365233::SegmentInfo", "group__SceModulemgrKernel.html#ga7b78eed4124cfa99315e26767883f611", null ],
+    [ "SceKernelModuleListInfo::@172026136004101112155336350171365006100313134063::@364355135266112253252267063141240342165000365233::addr", "group__SceModulemgrKernel.html#ga601ed0a9084bd8974ffea8a6f1dba1e6", null ],
+    [ "SceKernelModuleListInfo::@172026136004101112155336350171365006100313134063::seg4", "group__SceModulemgrKernel.html#gaf35d029850cf2775347896e168b60f97", null ],
     [ "SceKernelModuleExportEntry::libnid", "group__SceModulemgrKernel.html#ga645b714273c28b65917de8c4428b8750", null ],
     [ "SceKernelModuleExportEntry::entry", "group__SceModulemgrKernel.html#ga007dcd95be972c08bdce5d884bf5e4b3", null ],
     [ "SceKernelModuleImportNonlinkedInfo::size", "group__SceModulemgrKernel.html#ga78a6bfa0123a1034e3704099432d06cd", null ],

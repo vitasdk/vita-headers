@@ -14,7 +14,7 @@ var group__SceBtKernel =
       [ "unk5", "group__SceBtKernel.html#ga800d20b001143429e5c578a1585d1acd", null ]
     ] ],
     [ "SceBtEvent", "group__SceBtKernel.html#structSceBtEvent", [
-      [ "__attribute__", "group__SceBtKernel.html#gacd10b75f66b42c56986eed58d6e00e63", null ]
+      [ "__attribute__", "group__SceBtKernel.html#ga2c94de9d9885ca9f067676381692db6e", null ]
     ] ],
     [ "_SceBtHidRequest", "group__SceBtKernel.html#struct__SceBtHidRequest", [
       [ "unk00", "group__SceBtKernel.html#ga10f43cfac57386a75147234ea03a30b1", null ],
@@ -30,7 +30,7 @@ var group__SceBtKernel =
     [ "SceBtEvent.__attribute__", "group__SceBtKernel.html#unionSceBtEvent_8____attribute____", [
       [ "data", "group__SceBtKernel.html#a72149f316fe252b6b095a334193bd4f6", null ]
     ] ],
-    [ "SceBtEvent.__attribute__.__unnamed25__", "group__SceBtKernel.html#structSceBtEvent_8____attribute_____8____unnamed25____", [
+    [ "SceBtEvent.__attribute__.__unnamed0__", "group__SceBtKernel.html#structSceBtEvent_8____attribute_____8____unnamed0____", [
       [ "id", "group__SceBtKernel.html#ab80bb7740288fda1f201890375a60c8f", null ],
       [ "unk1", "group__SceBtKernel.html#aba77cebee9570b56187931adf86ebf03", null ],
       [ "unk2", "group__SceBtKernel.html#a4e8a43f83c5d21f5b23ea91624d1f81b", null ],
@@ -571,14 +571,14 @@ var group__SceBtKernel =
     [ "SceBtRegisteredInfo::unk4", "group__SceBtKernel.html#ga6160f587f79c55e33ad8651100ee73c3", null ],
     [ "SceBtRegisteredInfo::name", "group__SceBtKernel.html#gad9b0d521d7a13fa50cadf5903ab484a7", null ],
     [ "SceBtRegisteredInfo::unk5", "group__SceBtKernel.html#ga800d20b001143429e5c578a1585d1acd", null ],
-    [ "SceBtEvent::@23::data", "group__SceBtKernel.html#ga1517de63d42c2187576ae5c2401197cf", null ],
-    [ "SceBtEvent::@23::@24::id", "group__SceBtKernel.html#ga6eed73a08bb49bb94e6748b11c18a179", null ],
-    [ "SceBtEvent::@23::@24::unk1", "group__SceBtKernel.html#ga0d6dbc82357f242f6935ccc87dd43764", null ],
-    [ "SceBtEvent::@23::@24::unk2", "group__SceBtKernel.html#ga1cea7b6965c4d4d3888cf00936a573a8", null ],
-    [ "SceBtEvent::@23::@24::unk3", "group__SceBtKernel.html#ga630113cb440b113f656824266b4371d8", null ],
-    [ "SceBtEvent::@23::@24::mac0", "group__SceBtKernel.html#ga463e00b37da68b2dc4219a48639faf1c", null ],
-    [ "SceBtEvent::@23::@24::mac1", "group__SceBtKernel.html#ga41265444517467d93ef100f06eeac08e", null ],
-    [ "SceBtEvent::__attribute__", "group__SceBtKernel.html#gacd10b75f66b42c56986eed58d6e00e63", null ],
+    [ "SceBtEvent::@062046174165216111113360252351344262054040167224::data", "group__SceBtKernel.html#ga30f241b138579d33206943babc462d4c", null ],
+    [ "SceBtEvent::@062046174165216111113360252351344262054040167224::@145263067165013333121040160313207040346366050326::id", "group__SceBtKernel.html#ga8593b0be71374ce054ec7335947eb8d7", null ],
+    [ "SceBtEvent::@062046174165216111113360252351344262054040167224::@145263067165013333121040160313207040346366050326::unk1", "group__SceBtKernel.html#ga9b8f872e29d33b293f71f515766fd536", null ],
+    [ "SceBtEvent::@062046174165216111113360252351344262054040167224::@145263067165013333121040160313207040346366050326::unk2", "group__SceBtKernel.html#gaade88848bca02a50b484cff063d738db", null ],
+    [ "SceBtEvent::@062046174165216111113360252351344262054040167224::@145263067165013333121040160313207040346366050326::unk3", "group__SceBtKernel.html#gab926263ae33f9be157acaccc67952357", null ],
+    [ "SceBtEvent::@062046174165216111113360252351344262054040167224::@145263067165013333121040160313207040346366050326::mac0", "group__SceBtKernel.html#ga773d3550977a6db6a780f5fbeb54ca13", null ],
+    [ "SceBtEvent::@062046174165216111113360252351344262054040167224::@145263067165013333121040160313207040346366050326::mac1", "group__SceBtKernel.html#ga0b87f0f25471e1436d1a9eefb352ced0", null ],
+    [ "SceBtEvent::__attribute__", "group__SceBtKernel.html#ga2c94de9d9885ca9f067676381692db6e", null ],
     [ "_SceBtHidRequest::unk00", "group__SceBtKernel.html#ga10f43cfac57386a75147234ea03a30b1", null ],
     [ "_SceBtHidRequest::unk04", "group__SceBtKernel.html#gacbfa9c8d05bbe123c312785b75551bb3", null ],
     [ "_SceBtHidRequest::type", "group__SceBtKernel.html#gaac98df1c4494b9609211063aa25ebd3c", null ],

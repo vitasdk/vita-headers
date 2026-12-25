@@ -1,7 +1,7 @@
 var group__SceKernelDebugKernel =
 [
     [ "SceKernelDebugInfo", "group__SceKernelDebugKernel.html#structSceKernelDebugInfo", [
-      [ "__attribute__", "group__SceKernelDebugKernel.html#ga88355c5ffaa043e0138459cce88b48f0", null ],
+      [ "__attribute__", "group__SceKernelDebugKernel.html#gaa5f0a2649aa8752b86f575de994c652e", null ],
       [ "func", "group__SceKernelDebugKernel.html#gab0ec8ddaa2d064689ee2d9cd467dab51", null ],
       [ "line", "group__SceKernelDebugKernel.html#ga81b216600699b8281db7623c489217d3", null ],
       [ "file", "group__SceKernelDebugKernel.html#ga5af6041f8d28b76ae29ded5c0b94ad0c", null ]
@@ -37,17 +37,17 @@ var group__SceKernelDebugKernel =
       [ "item_size", "group__SceKernelDebugKernel.html#ga28626dbd1177c2cad1c23815e44efa65", null ]
     ] ],
     [ "SceKernelDebugInfo.__attribute__", "group__SceKernelDebugKernel.html#unionSceKernelDebugInfo_8____attribute____", null ],
-    [ "SceKernelDebugInfo.__attribute__.__unnamed29__", "group__SceKernelDebugKernel.html#structSceKernelDebugInfo_8____attribute_____8____unnamed29____", [
+    [ "SceKernelDebugInfo.__attribute__.__unnamed0__", "group__SceKernelDebugKernel.html#structSceKernelDebugInfo_8____attribute_____8____unnamed0____", [
       [ "fileHash", "group__SceKernelDebugKernel.html#ab90df27c74bb62e4043d4c44e2335467", null ],
       [ "lineHash", "group__SceKernelDebugKernel.html#ae2b1d9fa87f11e50f046bf1f4b0ff21a", null ],
       [ "funcHash", "group__SceKernelDebugKernel.html#a4d034b272b71aa84fad7e07ea83d1c52", null ]
     ] ],
-    [ "SceKernelDebugInfo.__attribute__.__unnamed31__", "group__SceKernelDebugKernel.html#structSceKernelDebugInfo_8____attribute_____8____unnamed31____", [
+    [ "SceKernelDebugInfo.__attribute__.__unnamed1__", "group__SceKernelDebugKernel.html#structSceKernelDebugInfo_8____attribute_____8____unnamed1____", [
       [ "hex_value0_hi", "group__SceKernelDebugKernel.html#abc1ae79b4f3ee17150e279f4bdc313bf", null ],
       [ "hex_value0_lo", "group__SceKernelDebugKernel.html#a9bbf09ac41433f4d9339bfaba248e961", null ],
       [ "hex_value1", "group__SceKernelDebugKernel.html#aabb249b03446b111024aa83dd71fc671", null ]
     ] ],
-    [ "SceKernelDebugEventLog.__unnamed33__", "group__SceKernelDebugKernel.html#unionSceKernelDebugEventLog_8____unnamed33____", [
+    [ "SceKernelDebugEventLog.__unnamed0__", "group__SceKernelDebugKernel.html#unionSceKernelDebugEventLog_8____unnamed0____", [
       [ "type1", "group__SceKernelDebugKernel.html#a3156e42ab24604b8de92a93ed761532d", null ],
       [ "type2", "group__SceKernelDebugKernel.html#a8fe8b170aa076a4233d8eda7d28804d4", null ],
       [ "type3", "group__SceKernelDebugKernel.html#aa9e513b87ac56ff5c69100f536b06805", null ]
@@ -130,13 +130,13 @@ var group__SceKernelDebugKernel =
     [ "ksceKernelGetTtyInfo", "group__SceKernelDebugKernel.html#ga6fc86f5be6249a986b161e710bfc69aa", null ],
     [ "ksceEventLogPutForCurrentThread", "group__SceKernelDebugKernel.html#gafc9594c6b4a4cc87e0744e642415dbeb", null ],
     [ "ksceEventLogPut", "group__SceKernelDebugKernel.html#ga932763831b9cf169967d2cbf88ac1189", null ],
-    [ "SceKernelDebugInfo::@27::@28::fileHash", "group__SceKernelDebugKernel.html#ga48f80a34e9a2adeccb30b5dbfd496117", null ],
-    [ "SceKernelDebugInfo::@27::@28::lineHash", "group__SceKernelDebugKernel.html#gae73dd08be888027f7d4ee25e5d628fcb", null ],
-    [ "SceKernelDebugInfo::@27::@28::funcHash", "group__SceKernelDebugKernel.html#ga4a6249bb14cca869667d66969898daba", null ],
-    [ "SceKernelDebugInfo::@27::@30::hex_value0_hi", "group__SceKernelDebugKernel.html#gabc78b35de7f5bd65f0e8cdc1384887ba", null ],
-    [ "SceKernelDebugInfo::@27::@30::hex_value0_lo", "group__SceKernelDebugKernel.html#gab17171c361e305b43ddec8c017729f2b", null ],
-    [ "SceKernelDebugInfo::@27::@30::hex_value1", "group__SceKernelDebugKernel.html#ga89f5edd8948a9551ed6f93afe5cd9da7", null ],
-    [ "SceKernelDebugInfo::__attribute__", "group__SceKernelDebugKernel.html#ga88355c5ffaa043e0138459cce88b48f0", null ],
+    [ "SceKernelDebugInfo::@117107362307072337261014331222273152127042274137::@221135341243063137314100221323106322116173147275::fileHash", "group__SceKernelDebugKernel.html#gad78bb97693d638e97257f5a1d6acc57c", null ],
+    [ "SceKernelDebugInfo::@117107362307072337261014331222273152127042274137::@221135341243063137314100221323106322116173147275::lineHash", "group__SceKernelDebugKernel.html#ga92fd4f3906e823e0a269acf85f9af3f3", null ],
+    [ "SceKernelDebugInfo::@117107362307072337261014331222273152127042274137::@221135341243063137314100221323106322116173147275::funcHash", "group__SceKernelDebugKernel.html#ga765e3dd0ee834a25e8194034719634fb", null ],
+    [ "SceKernelDebugInfo::@117107362307072337261014331222273152127042274137::@335121277262042331004014012257224076111122022011::hex_value0_hi", "group__SceKernelDebugKernel.html#gad40910f901131b2798890bd6bca304c5", null ],
+    [ "SceKernelDebugInfo::@117107362307072337261014331222273152127042274137::@335121277262042331004014012257224076111122022011::hex_value0_lo", "group__SceKernelDebugKernel.html#gadb9ef16c6cce4b799e8b3999bd5b4a5a", null ],
+    [ "SceKernelDebugInfo::@117107362307072337261014331222273152127042274137::@335121277262042331004014012257224076111122022011::hex_value1", "group__SceKernelDebugKernel.html#gabcfb260c8bc67228ffe0034dc338a060", null ],
+    [ "SceKernelDebugInfo::__attribute__", "group__SceKernelDebugKernel.html#gaa5f0a2649aa8752b86f575de994c652e", null ],
     [ "SceKernelDebugInfo::func", "group__SceKernelDebugKernel.html#gab0ec8ddaa2d064689ee2d9cd467dab51", null ],
     [ "SceKernelDebugInfo::line", "group__SceKernelDebugKernel.html#ga81b216600699b8281db7623c489217d3", null ],
     [ "SceKernelDebugInfo::file", "group__SceKernelDebugKernel.html#ga5af6041f8d28b76ae29ded5c0b94ad0c", null ],
@@ -174,9 +174,9 @@ var group__SceKernelDebugKernel =
     [ "SceKernelDebugEventLog::time", "group__SceKernelDebugKernel.html#ga3b0a5f5f858991b77fcea8b14f6af89f", null ],
     [ "SceKernelDebugEventLog::data_0x38", "group__SceKernelDebugKernel.html#gabc42df82f31b2f8575a0186e768b7b64", null ],
     [ "SceKernelDebugEventLog::item_size", "group__SceKernelDebugKernel.html#ga28626dbd1177c2cad1c23815e44efa65", null ],
-    [ "SceKernelDebugEventLog::@32::type1", "group__SceKernelDebugKernel.html#ga3fd2d1605d0704b70fb311151605d049", null ],
-    [ "SceKernelDebugEventLog::@32::type2", "group__SceKernelDebugKernel.html#gafa3472e18a99a63dbdd2942d25d89530", null ],
-    [ "SceKernelDebugEventLog::@32::type3", "group__SceKernelDebugKernel.html#ga846964518321abaaf9d6de37970a380e", null ],
+    [ "SceKernelDebugEventLog::@126201355107024104163044312034005164337132240322::type1", "group__SceKernelDebugKernel.html#ga8943693df5b5e2dcf6969c9943a68b66", null ],
+    [ "SceKernelDebugEventLog::@126201355107024104163044312034005164337132240322::type2", "group__SceKernelDebugKernel.html#ga4d8ee45ebfd3a9df10d225920f13a926", null ],
+    [ "SceKernelDebugEventLog::@126201355107024104163044312034005164337132240322::type3", "group__SceKernelDebugKernel.html#ga2ede2dac0eff15415f5f049ada753cf7", null ],
     [ "size", "group__SceKernelDebugKernel.html#ga318cc63d979387c711a064d4e56f1132", null ],
     [ "data_0x04", "group__SceKernelDebugKernel.html#ga85ea3db869ccdb28ac6b023748ebdf5b", null ],
     [ "flags", "group__SceKernelDebugKernel.html#gac8bf36fe0577cba66bccda3a6f7e80a4", null ],
@@ -186,7 +186,7 @@ var group__SceKernelDebugKernel =
     [ "time", "group__SceKernelDebugKernel.html#gae9c48e1047c871aefb9faa2f6d89fd3a", null ],
     [ "data_0x38", "group__SceKernelDebugKernel.html#ga47283af023862852025db2ad6755a1fe", null ],
     [ "item_size", "group__SceKernelDebugKernel.html#ga080663219415d3e589dafbcdf4d7a2df", null ],
-    [ "@34::type1", "group__SceKernelDebugKernel.html#ga43859da54ba0b9dbf356fc3333ad971f", null ],
-    [ "@34::type2", "group__SceKernelDebugKernel.html#gaf6471ac5568b07607bf6e0f725a55e39", null ],
-    [ "@34::type3", "group__SceKernelDebugKernel.html#ga037f13930ef2f1b04009294107c23a38", null ]
+    [ "@145334241330061354361211321201072235341335021352::type1", "group__SceKernelDebugKernel.html#ga8ac5032c5f26c9ecbab35bcf98bfab83", null ],
+    [ "@145334241330061354361211321201072235341335021352::type2", "group__SceKernelDebugKernel.html#ga16b8b69070b91724f2699177011eb445", null ],
+    [ "@145334241330061354361211321201072235341335021352::type3", "group__SceKernelDebugKernel.html#ga129bf01e88fbaa1e902f2a832a623978", null ]
 ];

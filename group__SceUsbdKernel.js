@@ -143,7 +143,7 @@ var group__SceUsbdKernel =
     [ "SCE_USBD_DEVICE_SPEED_FS", "group__SceUsbdKernel.html#ga3a41658a2a2a72f44aadf2b5fc033250", null ],
     [ "SCE_USBD_DEVICE_SPEED_HS", "group__SceUsbdKernel.html#ga6fbfffb1d4424e6c7b693775c2c4d24c", null ],
     [ "ksceUsbdSetConfiguration", "group__SceUsbdKernel.html#gad5902f17a3525525af17b02cdcd5b404", null ],
-    [ "ksceUsbdSetConfiguration", "group__SceUsbdKernel.html#gad5902f17a3525525af17b02cdcd5b404", null ],
+    [ "ksceUsbdSetConfiguration", "group__SceUsbdKernel.html#ga41f2a8a4055ad40ad3f06a299805e075", null ],
     [ "ksceUsbdClearDeviceFeature", "group__SceUsbdKernel.html#ga72eb701658ffc1ebc388cf7e2c818140", null ],
     [ "ksceUsbdClearInterfaceFeature", "group__SceUsbdKernel.html#gabae011bd6917db8cb5a8e1a63436bd62", null ],
     [ "ksceUsbdClearEndpointFeature", "group__SceUsbdKernel.html#ga12b7d0a9a54f0cdd19d5911f7be04b96", null ],

@@ -1,6 +1,6 @@
 var excpmgr_8h =
 [
-    [ "SceExcpmgrExceptionHandler", "group__SceExcpmgrKernel.html#ga10137c58f1bf80f35e9cec90612e7164", null ],
+    [ "SceExcpmgrExceptionHandler", "group__SceExcpmgrKernel.html#ga97d261a858486240226227e2651f1d9c", null ],
     [ "SceExcpKind", "group__SceExcpmgrKernel.html#ga9b3daa6d42c404744d8f43ea28173972", [
       [ "SCE_EXCP_RESET", "group__SceExcpmgrKernel.html#gga9b3daa6d42c404744d8f43ea28173972af9cd52d88049f225a069873ed407c493", null ],
       [ "SCE_EXCP_UNDEF_INSTRUCTION", "group__SceExcpmgrKernel.html#gga9b3daa6d42c404744d8f43ea28173972a729a765aed49ca5ad4aa1e499901fca1", null ],

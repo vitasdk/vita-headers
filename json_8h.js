@@ -8,5 +8,5 @@ var json_8h =
       [ "SCE_JSON_PARSER_ERROR_FILE_LOAD", "group__SceLibJsonUser.html#ggaf30a6fdf3792f781b11100140db91301aa99aa371bac374bb22d12e16372ad8a9", null ],
       [ "SCE_JSON_PARSER_ERROR_INVALID_TOKEN", "group__SceLibJsonUser.html#ggaf30a6fdf3792f781b11100140db91301a5b242caa01442f4417a49f5a882e4c84", null ]
     ] ],
-    [ "ValueType", "json_8h.html#ga4fd6d8e5cb54326aa629828a9617481b", null ]
+    [ "sce::Json::ValueType", "group__SceLibJsonUser.html#ga4fd6d8e5cb54326aa629828a9617481b", null ]
 ];

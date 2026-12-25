@@ -4,7 +4,7 @@ var group__SceSdifKernel_structSceSdifCmdInput =
     [ "state_flags", "group__SceSdifKernel.html#gabfb9d598c7aea0853e211481d3807164", null ],
     [ "command", "group__SceSdifKernel.html#ga2d1753e572e26b011b88f3f83c642284", null ],
     [ "argument", "group__SceSdifKernel.html#ga323b856051c9b2ecd80b25189d746756", null ],
-    [ "response", "group__SceSdifKernel.html#gaaa15af4129c76c6ee1d88871d2c6793c", null ],
+    [ "response", "group__SceSdifKernel.html#gad15eab1ca67d8c4375be10f64e580f12", null ],
     [ "buffer", "group__SceSdifKernel.html#ga1f2ba55024308a7286c2110222feea4b", null ],
     [ "block_size", "group__SceSdifKernel.html#ga7984215ff5e97a37ad90f1b727e14f6f", null ],
     [ "block_count", "group__SceSdifKernel.html#ga23f2adae283e436fa9e20f315ef23ea2", null ],

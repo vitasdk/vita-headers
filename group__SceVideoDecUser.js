@@ -101,7 +101,8 @@ var group__SceVideoDecUser =
       [ "SCE_VIDEODEC_ERROR_INVALID_ARGUMENT_SIZE", "group__SceVideoDecUser.html#ggacab7dff1511b1a3851ffeec15fb9d3eaa5aa055fa487725f49bdad4e390a399a2", null ]
     ] ],
     [ "SceVideodecType", "group__SceVideoDecUser.html#ga1a8596acb42844a48ee87c183d22b91c", [
-      [ "SCE_VIDEODEC_TYPE_HW_AVCDEC", "group__SceVideoDecUser.html#gga1a8596acb42844a48ee87c183d22b91ca1c97c59e91a1d88edddaf410c0fa0f5d", null ]
+      [ "SCE_VIDEODEC_TYPE_HW_AVCDEC", "group__SceVideoDecUser.html#gga1a8596acb42844a48ee87c183d22b91ca1c97c59e91a1d88edddaf410c0fa0f5d", null ],
+      [ "SCE_VIDEODEC_TYPE_HW_M4VDEC", "group__SceVideoDecUser.html#gga1a8596acb42844a48ee87c183d22b91cae73aadfae0496c6875bbffffe3c6d761", null ]
     ] ],
     [ "SceAvcdecErrorCode", "group__SceVideoDecUser.html#gaf81c12ed1ad94fbb7ec55a9a0ce66118", [
       [ "SCE_AVCDEC_ERROR_INVALID_TYPE", "group__SceVideoDecUser.html#ggaf81c12ed1ad94fbb7ec55a9a0ce66118ac1a8e951b0af5d6ef356073c900efc23", null ],
@@ -141,6 +142,7 @@ var group__SceVideoDecUser =
     [ "SCE_VIDEODEC_ERROR_INVALID_STREAM", "group__SceVideoDecUser.html#ggacab7dff1511b1a3851ffeec15fb9d3eaa208c93a7e1fea53e032f7a9333e729fa", null ],
     [ "SCE_VIDEODEC_ERROR_INVALID_ARGUMENT_SIZE", "group__SceVideoDecUser.html#ggacab7dff1511b1a3851ffeec15fb9d3eaa5aa055fa487725f49bdad4e390a399a2", null ],
     [ "SCE_VIDEODEC_TYPE_HW_AVCDEC", "group__SceVideoDecUser.html#gga1a8596acb42844a48ee87c183d22b91ca1c97c59e91a1d88edddaf410c0fa0f5d", null ],
+    [ "SCE_VIDEODEC_TYPE_HW_M4VDEC", "group__SceVideoDecUser.html#gga1a8596acb42844a48ee87c183d22b91cae73aadfae0496c6875bbffffe3c6d761", null ],
     [ "SCE_AVCDEC_ERROR_INVALID_TYPE", "group__SceVideoDecUser.html#ggaf81c12ed1ad94fbb7ec55a9a0ce66118ac1a8e951b0af5d6ef356073c900efc23", null ],
     [ "SCE_AVCDEC_ERROR_INVALID_PARAM", "group__SceVideoDecUser.html#ggaf81c12ed1ad94fbb7ec55a9a0ce66118a313c31e75cebb7a7e6e437df261f707c", null ],
     [ "SCE_AVCDEC_ERROR_OUT_OF_MEMORY", "group__SceVideoDecUser.html#ggaf81c12ed1ad94fbb7ec55a9a0ce66118ab7d84ea55bbba243b430680b21182bd7", null ],
@@ -175,11 +177,18 @@ var group__SceVideoDecUser =
     [ "VITASDK_BUILD_ASSERT_EQ", "group__SceVideoDecUser.html#ga2ffd7f7cfd7fc8662efaef9ee2cae094", null ],
     [ "VITASDK_BUILD_ASSERT_EQ", "group__SceVideoDecUser.html#ga513e1a37f435f4c89866bcf6955638f6", null ],
     [ "sceVideodecInitLibrary", "group__SceVideoDecUser.html#ga50d392f054ee702b2ec8b7b7d334fd2d", null ],
+    [ "sceVideodecInitLibraryInternal", "group__SceVideoDecUser.html#gaf36a75f5f61c5a35607646930fc27bfc", null ],
     [ "sceVideodecTermLibrary", "group__SceVideoDecUser.html#gadd69056c5b1e8d33e02563138c53bc52", null ],
     [ "sceAvcdecQueryDecoderMemSize", "group__SceVideoDecUser.html#gafd62bbaf116461d1d4b993f8b818f4af", null ],
     [ "sceAvcdecCreateDecoder", "group__SceVideoDecUser.html#ga60e790eac99ad60ddd3dae1a2d4ef0ab", null ],
     [ "sceAvcdecDeleteDecoder", "group__SceVideoDecUser.html#ga7fd2527071b87b4c11c8c8b8b1d113f1", null ],
     [ "sceAvcdecDecode", "group__SceVideoDecUser.html#ga6230244733b5d420f7d8d3659542b2f0", null ],
+    [ "sceAvcdecDecodeStop", "group__SceVideoDecUser.html#ga18991bebf326ad4a88815595d6c85352", null ],
+    [ "sceM4vdecQueryDecoderMemSize", "group__SceVideoDecUser.html#ga9aef176b55813e3eba0512c51813aa7b", null ],
+    [ "sceM4vdecCreateDecoder", "group__SceVideoDecUser.html#ga3c55fdcdd11120f3352de071656ddbba", null ],
+    [ "sceM4vdecDeleteDecoder", "group__SceVideoDecUser.html#ga0887eed71a74526dfa76af8c06ef4197", null ],
+    [ "sceM4vdecDecode", "group__SceVideoDecUser.html#gac82b29ceb2c5d33ecc28e36d0e3f9629", null ],
+    [ "sceM4vdecDecodeStop", "group__SceVideoDecUser.html#gaa898bc4c41b99cfe17e2f4f2748f4ae6", null ],
     [ "SceVideodecQueryInitInfoHwAvcdec::size", "group__SceVideoDecUser.html#ga0b24188e8e67c0b3fb566ef7ba3197cd", null ],
     [ "SceVideodecQueryInitInfoHwAvcdec::horizontal", "group__SceVideoDecUser.html#gadfc02f9f335efbf196407906cf6727bd", null ],
     [ "SceVideodecQueryInitInfoHwAvcdec::vertical", "group__SceVideoDecUser.html#ga626182902f03c460c12d016b1d674996", null ],
