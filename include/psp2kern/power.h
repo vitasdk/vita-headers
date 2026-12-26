@@ -32,6 +32,15 @@ int kscePowerRegisterCallback(SceUID cbid);
 int kscePowerUnregisterCallback(SceUID cbid);
 
 /**
+ * Enables or Disables callbacks
+ *
+ * @param mask - 0xFFFFFFFF to enable all callbacks, 0 for disable al callbacks
+ *
+ * @return 0 on success
+ */
+int kscePowerSetCallbackState(ScePowerCallbackType mask);
+
+/**
  * Returns battery charging status
  *
  * @return SCE_TRUE if under charge, SCE_FALSE otherwise
