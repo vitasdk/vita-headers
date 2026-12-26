@@ -8,7 +8,9 @@ modules:
         kernel: false
         nid: 0x2820117D
         functions:
+          sceUsbSerialClearBuffer: 0x0ACC8A92
           sceUsbSerialClose: 0xF2415853
+          sceUsbSerialClosePort: 0x2C08272C
           sceUsbSerialGetRecvBufferSize: 0xE8567A87
           sceUsbSerialRecv: 0xF26DC8D8
           sceUsbSerialSend: 0x89E71202
