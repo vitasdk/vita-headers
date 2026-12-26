@@ -35,10 +35,10 @@ def make_install(target):
     os.chdir(curr)
 
 def definition_check():
-    return execute('python .travis.d/definition_check.py', force_print=True)
+    return execute('python3 scripts/definition_check.py', force_print=True)
 
 def definition_ordering(yml):
-    return execute('bash .travis.d/definition_ordering.sh {}'.format(yml))
+    return execute('bash scripts/definition_ordering.sh {}'.format(yml))
 
 if __name__ == '__main__':
     import sys
