@@ -10,6 +10,7 @@ var psp2kern_2power_8h =
     ] ],
     [ "kscePowerRegisterCallback", "group__ScePowerKernel.html#ga4bc1a0655e5983f2e5dec68b5bae3f8b", null ],
     [ "kscePowerUnregisterCallback", "group__ScePowerKernel.html#ga056bb04e0e62fd134156b746889adf41", null ],
+    [ "kscePowerSetCallbackState", "group__ScePowerKernel.html#ga72092ad922ecd6e73abb459a4716fd24", null ],
     [ "kscePowerIsBatteryCharging", "group__ScePowerKernel.html#ga9ef0d9952ff9bc4d771d5b20e3bdecb0", null ],
     [ "kscePowerGetBatteryLifePercent", "group__ScePowerKernel.html#ga72df6c77b5bccae4109d64640cfa4375", null ],
     [ "kscePowerIsSuspendRequired", "group__ScePowerKernel.html#gab6787d2941064aab8e3246a22b55a2b8", null ],

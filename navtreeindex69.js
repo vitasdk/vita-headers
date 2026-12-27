@@ -1,5 +1,6 @@
 var NAVTREEINDEX69 =
 {
+"group__SceSysmemKernel.html#ga1d1185f69d5a0a164b4af22b5d9f3fcf":[1,7,10,1,100],
 "group__SceSysmemKernel.html#ga1dd7c94a15b29d3e3bed2f3fe970542f":[1,7,10,1,101],
 "group__SceSysmemKernel.html#ga1e3a30258fcd0f61b6b485110f0eb872":[1,7,10,1,22],
 "group__SceSysmemKernel.html#ga1ec80f40d8ddfa9b69aea08bb441ee40":[1,7,10,1,149],
@@ -248,6 +249,5 @@ var NAVTREEINDEX69 =
 "group__SceSysmemKernel.html#gab656b11804df0e73c9891b016aff18b8":[1,7,10,1,130],
 "group__SceSysmemKernel.html#gab7c41c9bee7c002cd88a5a8b2d167143":[1,7,10,1,141],
 "group__SceSysmemKernel.html#gab8b3d8a0785853cb784efcfa26a641b9":[1,7,10,1,170],
-"group__SceSysmemKernel.html#gab9b345d2fa110f176e7e28eec391ac3d":[1,7,10,1,150],
-"group__SceSysmemKernel.html#gabada70b13c1749ff0ef53921547acb07":[1,7,10,1,92]
+"group__SceSysmemKernel.html#gab9b345d2fa110f176e7e28eec391ac3d":[1,7,10,1,150]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX75 =
 {
+"group__SceTouchUser.html#ga1647f68cc2f4b013b4776179b7e32f91":[1,1,1,0,33],
 "group__SceTouchUser.html#ga19086a47239e3be5e16b58c32831468f":[1,1,1,0,31],
 "group__SceTouchUser.html#ga1be514c50dff91429a192c78f227f4b0":[1,1,1,0,21],
 "group__SceTouchUser.html#ga29ce7c241d0e5626d93b69af7862be0c":[1,1,1,0,30],
@@ -248,6 +249,5 @@ var NAVTREEINDEX75 =
 "group__SceTypesKernel.html#gaae6d39e0dfac491a8a2d87b77121a213":[1,15,0,1,232],
 "group__SceTypesKernel.html#gab1bcf7d8b15df17d3b286f6580ba2492":[1,15,0,1,69],
 "group__SceTypesKernel.html#gab2eda1fc6543c611377a613bb58295f1":[1,15,0,1,53],
-"group__SceTypesKernel.html#gab3aeaddfa7fadfb592506319978aa517":[1,15,0,1,156],
-"group__SceTypesKernel.html#gab4e62685e441b2443bd40f3dd9acd454":[1,15,0,1,94]
+"group__SceTypesKernel.html#gab3aeaddfa7fadfb592506319978aa517":[1,15,0,1,156]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX76 =
 {
+"group__SceTypesKernel.html#gab4e62685e441b2443bd40f3dd9acd454":[1,15,0,1,94],
 "group__SceTypesKernel.html#gab5754ec0168b4b65a5334d9ddada460a":[1,15,0,1,65],
 "group__SceTypesKernel.html#gab5edd32fee63a5c39d61d295592b7537":[1,15,0,1,30],
 "group__SceTypesKernel.html#gab6014319532558d0e2109e6f3dfdfa79":[1,15,0,1,82],
@@ -248,6 +249,5 @@ var NAVTREEINDEX76 =
 "group__SceUartKernel.html#ga901ebf459a1a67af6756b78d1786568d":[1,6,5,0,0],
 "group__SceUdcd.html":[1,13,2],
 "group__SceUdcdKernel.html":[1,13,2,1],
-"group__SceUdcdKernel.html#ga00c2aba7d8809ff6c2e1da6462ed728d":[1,13,2,1,227],
-"group__SceUdcdKernel.html#ga014eb1d42b5f398150c321cd1702a3f8":[1,13,2,1,240]
+"group__SceUdcdKernel.html#ga00c2aba7d8809ff6c2e1da6462ed728d":[1,13,2,1,227]
 };

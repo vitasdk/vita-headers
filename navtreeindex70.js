@@ -1,5 +1,6 @@
 var NAVTREEINDEX70 =
 {
+"group__SceSysmemKernel.html#gabada70b13c1749ff0ef53921547acb07":[1,7,10,1,92],
 "group__SceSysmemKernel.html#gabbc259154e4239912bec06e30baf19fc":[1,7,10,1,219],
 "group__SceSysmemKernel.html#gabbd71fc837081fecceed0fabeec5caf0":[1,7,10,1,262],
 "group__SceSysmemKernel.html#gabce64b0dc39a5e1e5a5df615bcc3a24f":[1,7,10,1,307],
@@ -248,6 +249,5 @@ var NAVTREEINDEX70 =
 "group__SceSysmemUser.html#ggade50b30d60cd1a5343c714f63756d8c2a73063e8a396395be3cd9c12f844adf89":[1,7,10,0,9],
 "group__SceSysmemUser.html#structSceKernelAllocMemBlockOpt":[1,7,10,0,0],
 "group__SceSysmemUser.html#structSceKernelFreeMemorySizeInfo":[1,7,10,0,1],
-"group__SceSysmemUser.html#structSceKernelSubbudgetInfo":[1,7,10,0,2],
-"group__SceSysmodule.html":[1,7,4]
+"group__SceSysmemUser.html#structSceKernelSubbudgetInfo":[1,7,10,0,2]
 };

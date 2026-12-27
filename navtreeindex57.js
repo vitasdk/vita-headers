@@ -1,5 +1,6 @@
 var NAVTREEINDEX57 =
 {
+"group__ScePowerKernel.html#gga87add7efd8177f03fecc6fdf9233c57aa960abf1b2370b44f1f6c2419cff3d68f":[1,12,7,1,23],
 "group__ScePowerKernel.html#gga87add7efd8177f03fecc6fdf9233c57aa9a54e70b1537b652c098df2afce74fe5":[1,12,7,1,5,1],
 "group__ScePowerKernel.html#gga87add7efd8177f03fecc6fdf9233c57aa9a54e70b1537b652c098df2afce74fe5":[1,12,7,1,14],
 "group__ScePowerKernel.html#gga87add7efd8177f03fecc6fdf9233c57aa9f9a702d0db91b16caba6546ec1238c6":[1,12,7,1,5,3],
@@ -248,6 +249,5 @@ var NAVTREEINDEX57 =
 "group__SceProcessmgrUser.html#gaca5042f4a41a131e4cbc3cd5574d02fb":[1,7,8,0,11],
 "group__SceProcessmgrUser.html#gace18679986df83eff860e2e7f6cb44b5":[1,7,8,0,13],
 "group__SceProcessmgrUser.html#gace1d546dfe4aaad8846f6deef9e078ea":[1,7,8,0,5],
-"group__SceProcessmgrUser.html#gacf5f9da46c152edee0cdd3a248626477":[1,7,8,0,20],
-"group__SceProcessmgrUser.html#gad9cf8a5e1a312a5622fcf94a3b323173":[1,7,8,0,27]
+"group__SceProcessmgrUser.html#gacf5f9da46c152edee0cdd3a248626477":[1,7,8,0,20]
 };

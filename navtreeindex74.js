@@ -1,5 +1,6 @@
 var NAVTREEINDEX74 =
 {
+"group__SceThreadMgrUser.html#gaa6a9268018fdc26fd09309dc422bd23f":[1,7,9,0,330],
 "group__SceThreadMgrUser.html#gaa72dec54e11964ccb09f4bb0e23d5627":[1,7,9,0,278],
 "group__SceThreadMgrUser.html#gaa74ad12a10bc8cfb5ef3469331569863":[1,7,9,0,220],
 "group__SceThreadMgrUser.html#gaa7b113583f740b86a3d78b77680caae6":[1,7,9,0,341],
@@ -248,6 +249,5 @@ var NAVTREEINDEX74 =
 "group__SceTouchKernel.html#gaf42555ea0568a5e77f59c29f1c93514e":[1,1,1,1,5],
 "group__SceTouchKernel.html#structSceTouchDeviceInfo":[1,1,1,1,0],
 "group__SceTouchUser.html":[1,1,1,0],
-"group__SceTouchUser.html#ga0fd75fa508f96498840ac64c6d1393d6":[1,1,1,0,38],
-"group__SceTouchUser.html#ga1647f68cc2f4b013b4776179b7e32f91":[1,1,1,0,33]
+"group__SceTouchUser.html#ga0fd75fa508f96498840ac64c6d1393d6":[1,1,1,0,38]
 };

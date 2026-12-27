@@ -1,5 +1,6 @@
 var NAVTREEINDEX82 =
 {
+"group__SceVfsKernel.html#ga9f50e753a3c044b4a2a9fb9eef1947ac":[1,4,8,0,110],
 "group__SceVfsKernel.html#gaa058eba869d372987ef985ca132eef48":[1,4,8,0,224],
 "group__SceVfsKernel.html#gaa06007459e7c81201081af46c6c62c07":[1,4,8,0,309],
 "group__SceVfsKernel.html#gaa1693465b7415ad6470448e853e9d4ca":[1,4,8,0,230],
@@ -248,6 +249,5 @@ var NAVTREEINDEX82 =
 "group__SceVideoDecUser.html#gaa19a6a97ea71a728b22a984c133ba60b":[1,0,12,0,59],
 "group__SceVideoDecUser.html#gaa898bc4c41b99cfe17e2f4f2748f4ae6":[1,0,12,0,79],
 "group__SceVideoDecUser.html#gaa8998797ab1e739b39e48514565c46f9":[1,0,12,0,101],
-"group__SceVideoDecUser.html#gaa8a087ceece72ef504511a50fe223783":[1,0,12,0,127],
-"group__SceVideoDecUser.html#gaa93055f02cac3819a2e36a06f7d1ed4d":[1,0,12,0,93]
+"group__SceVideoDecUser.html#gaa8a087ceece72ef504511a50fe223783":[1,0,12,0,127]
 };

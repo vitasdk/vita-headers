@@ -1,5 +1,6 @@
 var NAVTREEINDEX73 =
 {
+"group__SceThreadMgrKernel.html#gaa7e9ab55b646fd2afac24968feb6c690":[1,7,9,1,100],
 "group__SceThreadMgrKernel.html#gaa946a49c521eec223d903695a70e8270":[1,7,9,1,49],
 "group__SceThreadMgrKernel.html#gaab53d6d4dce857d0409263b698c8dbfa":[1,7,9,1,85],
 "group__SceThreadMgrKernel.html#gaac6f5069937799a3cdafeb685eb12bc9":[1,7,9,1,61],
@@ -248,6 +249,5 @@ var NAVTREEINDEX73 =
 "group__SceThreadMgrUser.html#ga9feeb19d7954d102d387d3dba9bc83bd":[1,7,9,0,163],
 "group__SceThreadMgrUser.html#gaa01e5dd5ce9205e0a07dbcf2d52edc66":[1,7,9,0,296],
 "group__SceThreadMgrUser.html#gaa12bebd86b0409c380eaebbe3d401ffc":[1,7,9,0,329],
-"group__SceThreadMgrUser.html#gaa3b54986929bad87d48b5c4d11b8678e":[1,7,9,0,189],
-"group__SceThreadMgrUser.html#gaa6a9268018fdc26fd09309dc422bd23f":[1,7,9,0,330]
+"group__SceThreadMgrUser.html#gaa3b54986929bad87d48b5c4d11b8678e":[1,7,9,0,189]
 };

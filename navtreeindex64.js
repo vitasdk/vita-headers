@@ -1,5 +1,6 @@
 var NAVTREEINDEX64 =
 {
+"group__SceSblPostSsMgrKernel.html#ggac574ec50cc455f6b36d6a528207cbaf0abc4d9b4b79967879723aad1ef685ef11":[1,5,4,0,35],
 "group__SceSblPostSsMgrKernel.html#structSceSblActivationKey":[1,5,4,0,0],
 "group__SceSblPostSsMgrKernel.html#structSceSblAppKey":[1,5,4,0,2],
 "group__SceSblPostSsMgrKernel.html#structSceSblCloudDataKeyRing":[1,5,4,0,8],
@@ -248,6 +249,5 @@ var NAVTREEINDEX64 =
 "group__SceSblSsMgrKernel.html#gga917d4b36ff17e6252893f1223863aabfa1f45bcf1262a9801f4d0e84966494550":[1,7,22,0,11,0],
 "group__SceSblSsMgrKernel.html#gga917d4b36ff17e6252893f1223863aabfa1f45bcf1262a9801f4d0e84966494550":[1,7,22,0,14],
 "group__SceSblSsMgrKernel.html#gga917d4b36ff17e6252893f1223863aabfa226738ae5dcf35d54da53ec96fa70ce7":[1,7,22,0,11,5],
-"group__SceSblSsMgrKernel.html#gga917d4b36ff17e6252893f1223863aabfa226738ae5dcf35d54da53ec96fa70ce7":[1,7,22,0,19],
-"group__SceSblSsMgrKernel.html#gga917d4b36ff17e6252893f1223863aabfa27ef055cf1b578d43a551cdf307cd7db":[1,7,22,0,11,2]
+"group__SceSblSsMgrKernel.html#gga917d4b36ff17e6252893f1223863aabfa226738ae5dcf35d54da53ec96fa70ce7":[1,7,22,0,19]
 };

@@ -1,5 +1,6 @@
 var NAVTREEINDEX81 =
 {
+"group__SceVfsKernel.html#ga0396c3d195069c4244d54600316a7868":[1,4,8,0,256],
 "group__SceVfsKernel.html#ga04357e04fba7d2f5765534d14fa79554":[1,4,8,0,280],
 "group__SceVfsKernel.html#ga0533862bf2a40f240ca22ee22a31d479":[1,4,8,0,378],
 "group__SceVfsKernel.html#ga05da17e8fffb873cd145130c888a3dc7":[1,4,8,0,417],
@@ -248,6 +249,5 @@ var NAVTREEINDEX81 =
 "group__SceVfsKernel.html#ga9ce73e01f01865ad86ef85b7ea019431":[1,4,8,0,447],
 "group__SceVfsKernel.html#ga9dd51d28c790d453d1f8e7ba249cc229":[1,4,8,0,313],
 "group__SceVfsKernel.html#ga9e4af6c5d702d153b4d8cae80a3fdfc5":[1,4,8,0,254],
-"group__SceVfsKernel.html#ga9ed1feeba144739719fa582123b371ee":[1,4,8,0,103],
-"group__SceVfsKernel.html#ga9f50e753a3c044b4a2a9fb9eef1947ac":[1,4,8,0,110]
+"group__SceVfsKernel.html#ga9ed1feeba144739719fa582123b371ee":[1,4,8,0,103]
 };

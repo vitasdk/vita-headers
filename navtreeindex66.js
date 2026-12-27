@@ -1,5 +1,6 @@
 var NAVTREEINDEX66 =
 {
+"group__SceSdifKernel.html#ga2f2db3d334f6429ebc05f965d31f0993":[1,6,9,0,113],
 "group__SceSdifKernel.html#ga2f45b32123111152085e6fabe2c25ce8":[1,6,9,0,141],
 "group__SceSdifKernel.html#ga2fc7b926d332c5efbf201bd120f9170d":[1,6,9,0,130],
 "group__SceSdifKernel.html#ga31744890f01dcf681a06cce33b89d380":[1,6,9,0,69],
@@ -248,6 +249,5 @@ var NAVTREEINDEX66 =
 "group__SceSdstorKernel.html#ggacf15e4d3109a02bb1338f9215356912fad9b6419a4262d5dabb850ce05c9f07f6":[1,16,1,0,21],
 "group__SceSdstorKernel.html#ggad3ae31e96b0e46afd4ca0e3b3d6936a1a3fcc9c8c17eaba9f15c26b1586f2fe44":[1,16,1,0,7,2],
 "group__SceSdstorKernel.html#ggad3ae31e96b0e46afd4ca0e3b3d6936a1a3fcc9c8c17eaba9f15c26b1586f2fe44":[1,16,1,0,17],
-"group__SceSdstorKernel.html#ggad3ae31e96b0e46afd4ca0e3b3d6936a1a876233f1fd7b2faaa21ac46dd825665e":[1,16,1,0,7,0],
-"group__SceSdstorKernel.html#ggad3ae31e96b0e46afd4ca0e3b3d6936a1a876233f1fd7b2faaa21ac46dd825665e":[1,16,1,0,15]
+"group__SceSdstorKernel.html#ggad3ae31e96b0e46afd4ca0e3b3d6936a1a876233f1fd7b2faaa21ac46dd825665e":[1,16,1,0,7,0]
 };

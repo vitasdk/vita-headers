@@ -1,5 +1,6 @@
 var NAVTREEINDEX86 =
 {
+"psp2kern_2kernel_2rtc_8h.html":[4,0,1,2,2,23],
 "psp2kern_2kernel_2rtc_8h_source.html":[4,0,1,2,2,23],
 "psp2kern_2kernel_2utils_8h.html":[4,0,1,2,2,36],
 "psp2kern_2kernel_2utils_8h_source.html":[4,0,1,2,2,36],

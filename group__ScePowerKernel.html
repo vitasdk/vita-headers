@@ -149,6 +149,8 @@ Functions</h2></td></tr>
 <tr class="memdesc:ga4bc1a0655e5983f2e5dec68b5bae3f8b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Registers a ScePower Callback.  <br /></td></tr>
 <tr class="memitem:ga056bb04e0e62fd134156b746889adf41" id="r_ga056bb04e0e62fd134156b746889adf41"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga056bb04e0e62fd134156b746889adf41">kscePowerUnregisterCallback</a> (<a class="el" href="group__SceTypesKernel.html#ga9c036549fd8cfd554ba3aa26a397b663">SceUID</a> cbid)</td></tr>
 <tr class="memdesc:ga056bb04e0e62fd134156b746889adf41"><td class="mdescLeft">&#160;</td><td class="mdescRight">Unregister a callback.  <br /></td></tr>
+<tr class="memitem:ga72092ad922ecd6e73abb459a4716fd24" id="r_ga72092ad922ecd6e73abb459a4716fd24"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga72092ad922ecd6e73abb459a4716fd24">kscePowerSetCallbackState</a> (<a class="el" href="group__SceTypesKernel.html#gab5754ec0168b4b65a5334d9ddada460a">SceUInt32</a> <a class="el" href="group__SceLsdbUser.html#ga6f6f575fcd8b15d11ef0e1b0f18d8b60">mask</a>)</td></tr>
+<tr class="memdesc:ga72092ad922ecd6e73abb459a4716fd24"><td class="mdescLeft">&#160;</td><td class="mdescRight">Enables or Disables callbacks.  <br /></td></tr>
 <tr class="memitem:ga9ef0d9952ff9bc4d771d5b20e3bdecb0" id="r_ga9ef0d9952ff9bc4d771d5b20e3bdecb0"><td class="memItemLeft" align="right" valign="top"><a class="el" href="group__SceTypesKernel.html#ga492e1dc38bbe2713a4c93c64ec127d13">SceBool</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga9ef0d9952ff9bc4d771d5b20e3bdecb0">kscePowerIsBatteryCharging</a> (void)</td></tr>
 <tr class="memdesc:ga9ef0d9952ff9bc4d771d5b20e3bdecb0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Returns battery charging status.  <br /></td></tr>
 <tr class="memitem:ga72df6c77b5bccae4109d64640cfa4375" id="r_ga72df6c77b5bccae4109d64640cfa4375"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="#ga72df6c77b5bccae4109d64640cfa4375">kscePowerGetBatteryLifePercent</a> (void)</td></tr>
@@ -608,6 +610,32 @@ Simulated discharge duration in microseconds, or zero to keep the capacity const
   </dd>
 </dl>
 <dl class="section return"><dt>Returns</dt><dd>0 on success, &lt; 0 on error </dd></dl>
+
+</div>
+</div>
+<a id="ga72092ad922ecd6e73abb459a4716fd24" name="ga72092ad922ecd6e73abb459a4716fd24"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ga72092ad922ecd6e73abb459a4716fd24">&#9670;&#160;</a></span>kscePowerSetCallbackState()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int kscePowerSetCallbackState </td>
+          <td>(</td>
+          <td class="paramtype"><a class="el" href="group__SceTypesKernel.html#gab5754ec0168b4b65a5334d9ddada460a">SceUInt32</a></td>          <td class="paramname"><span class="paramname"><em>mask</em></span></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Enables or Disables callbacks. </p>
+<dl class="params"><dt>Parameters</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">mask</td><td>- Bitmask of <a class="el" href="#ga87add7efd8177f03fecc6fdf9233c57a">ScePowerCallbackType</a> flags. 0xFFFFFFFF enables all callbacks, 0 disables all callbacks</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Returns</dt><dd>0 on success </dd></dl>
 
 </div>
 </div>
