@@ -34,11 +34,11 @@ int kscePowerUnregisterCallback(SceUID cbid);
 /**
  * Enables or Disables callbacks
  *
- * @param mask - 0xFFFFFFFF to enable all callbacks, 0 for disable al callbacks
+ * @param mask - Bitmask of ::ScePowerCallbackType flags. 0xFFFFFFFF enables all callbacks, 0 disables all callbacks
  *
  * @return 0 on success
  */
-int kscePowerSetCallbackState(ScePowerCallbackType mask);
+int kscePowerSetCallbackState(SceUInt32 mask);
 
 /**
  * Returns battery charging status
