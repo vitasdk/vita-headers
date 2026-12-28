@@ -325,11 +325,12 @@ VITASDK_BUILD_ASSERT_EQ(8, SceKernelMutexOptParam);
 
 /** Current state of a mutex.
  *
- * The mutex information functions accept buffers of at most 0x40 bytes. They
- * copy no more than the caller requests. The former 0x3C layout is still
- * supported, but does not include the final priority-ceiling field.
+ * ::SceKernelMutexInfo remains 0x3C bytes for backwards compatibility. The
+ * mutex information functions accept buffers of at most 0x40 bytes and copy
+ * no more than the caller requests. To also receive the priority ceiling,
+ * use ::SceKernelMutexInfoExt with \a size set to `sizeof(SceKernelMutexInfoExt)`.
  *
- * @see sceKernelGetMutexInfo.
+ * @see sceKernelGetMutexInfo, ::SceKernelMutexInfoExt.
  */
 typedef struct SceKernelMutexInfo {
 	/** Number of bytes available in this structure. */
@@ -350,6 +351,35 @@ typedef struct SceKernelMutexInfo {
 	int             numWaitThreads;
 } SceKernelMutexInfo;
 VITASDK_BUILD_ASSERT_EQ(0x3C, SceKernelMutexInfo);
+
+/** Extended state of a mutex accepted by FW 3.60.
+ *
+ * ::SceKernelMutexInfo remains 0x3C bytes for backwards compatibility. To also
+ * receive \a ceilingPriority, initialize \a size to `sizeof(SceKernelMutexInfoExt)`.
+ *
+ * @see sceKernelGetMutexInfo, ::SceKernelMutexInfo.
+ */
+typedef struct SceKernelMutexInfoExt {
+	/** Number of bytes available in this structure; set to `sizeof(SceKernelMutexInfoExt)`. */
+	SceSize         size;
+	/** The UID of the mutex. */
+	SceUID          mutexId;
+	/** NUL-terminated name of the mutex. */
+	char            name[32];
+	/** Attributes. */
+	SceUInt         attr;
+	/** The initial count the mutex was created with. */
+	int             initCount;
+	/** The current count. */
+	int             currentCount;
+	/** The UID of the current owner of the mutex. */
+	SceUID          currentOwnerId;
+	/** Number of threads waiting on the mutex, as a ::SceUInt32 value. */
+	int             numWaitThreads;
+	/** Priority ceiling, or zero when unused. */
+	SceInt32        ceilingPriority;
+} SceKernelMutexInfoExt;
+VITASDK_BUILD_ASSERT_EQ(0x40, SceKernelMutexInfoExt); // size is from FW 3.60
 
 
 

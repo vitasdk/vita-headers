@@ -82,7 +82,10 @@ typedef struct SceKernelSegmentInfo {
 	void *vaddr;       //!< Segment virtual address.
 	SceSize memsz;     //!< Segment size in memory.
 	SceSize filesz;    //!< Segment size in the module file.
-  SceUInt res;    //!< unused
+	union {
+		SceUInt reserved;  //!< Left unchanged by the FW 3.60 kernel APIs.
+		SceUInt SCE_DEPRECATED_EX(res, "use reserved instead");
+	};
 } SceKernelSegmentInfo;
 VITASDK_BUILD_ASSERT_EQ(0x18, SceKernelSegmentInfo);
 
@@ -100,7 +103,10 @@ typedef struct SceKernelModuleInfo {
 	uint16_t modattr;                   //!< Module attributes.
 	uint8_t  modver[2];                 //!< Module version.
 	char module_name[28];               //!< Module name; zero the structure first to ensure NUL termination.
-  SceUInt unk28;
+	union {
+		SceUInt reserved;                   //!< Left unchanged by the FW 3.60 kernel APIs.
+		SceUInt SCE_DEPRECATED_EX(unk28, "use reserved instead");
+	};
 	void *start_entry;                  //!< Module start entry point.
 	void *stop_entry;                   //!< Module stop entry point.
 	void *exit_entry;                   //!< Module exit entry point.

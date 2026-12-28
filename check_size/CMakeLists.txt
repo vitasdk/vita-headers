@@ -24,3 +24,12 @@ set_target_properties(check_abi_regressions PROPERTIES
   CXX_STANDARD 11
   CXX_STANDARD_REQUIRED YES
 )
+
+add_library(check_compat_regressions OBJECT compat_regressions.cpp)
+target_include_directories(check_compat_regressions PRIVATE ../include)
+target_compile_definitions(check_compat_regressions PRIVATE ENABLE_VITASDK_BUILD_ASSERT)
+target_compile_options(check_compat_regressions PRIVATE -fshort-enums -Werror)
+set_target_properties(check_compat_regressions PROPERTIES
+  CXX_STANDARD 11
+  CXX_STANDARD_REQUIRED YES
+)

@@ -23,9 +23,18 @@ typedef enum SceKernelMemoryType {
 
 typedef struct SceKernelMemBlockInfo {
 	SceSize size;
-	void *mappedBase;
-	SceSize mappedSize;
-	int memoryType;
+	union {
+		void *mapped_base;
+		void *SCE_DEPRECATED_EX(mappedBase, "use mapped_base instead");
+	};
+	union {
+		SceSize mapped_size;
+		SceSize SCE_DEPRECATED_EX(mappedSize, "use mapped_size instead");
+	};
+	union {
+		int memory_type; //!< One of ::SceKernelMemoryType
+		int SCE_DEPRECATED_EX(memoryType, "use memory_type instead");
+	};
 	SceUInt32 access;
 	SceKernelMemBlockType type;
 } SceKernelMemBlockInfo;

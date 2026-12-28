@@ -37,27 +37,64 @@ typedef enum SceKernelMemoryRefPerm {
 // specific to 3.60
 typedef struct SceKernelAllocMemBlockKernelOpt {
 	SceSize size;                   //!< Size of this structure.
-	SceUInt32 field_4;
+	union {
+		SceUInt32 reserved;             //!< Ignored on FW 3.60.
+		SceUInt32 SCE_DEPRECATED_EX(field_4, "use reserved instead");
+	};
 	SceUInt32 attr;                 //!< Bitwise OR of ::SceKernelAllocMemBlockAttr values.
-	SceUInt32 field_C;
-	SceUInt32 paddr;
+	union {
+		void *vbase;                    //!< Optional virtual base address.
+		SceUInt32 SCE_DEPRECATED_EX(field_C, "use vbase instead");
+	};
+	void *paddr;                    //!< Optional physical base address.
 	SceSize alignment;
 	SceSize extraLow;
 	SceSize extraHigh;
-	SceUInt32 mirror_blockid;
+	union {
+		SceUID baseMemBlock;            //!< Base memblock UID, used with ::SCE_KERNEL_ALLOC_MEMBLOCK_ATTR_HAS_BASE.
+		SceUInt32 SCE_DEPRECATED_EX(mirror_blockid, "use baseMemBlock instead");
+	};
 	SceUID pid;
-	SceKernelPaddrList *paddr_list;
-	SceUInt32 field_2C;
-	SceUInt32 field_30;
-	SceUInt32 field_34;
-	SceUInt32 field_38;
-	SceUInt32 field_3C;
-	SceUInt32 field_40;
-	SceUInt32 field_44;
-	SceUInt32 field_48;
-	SceUInt32 field_4C;
-	SceUInt32 field_50;
-	SceUInt32 field_54;
+	SceKernelPAVector *paddr_list; //!< Input physical-address vector.
+	union {
+		/** Round allocation size up to this many bytes when ::SCE_KERNEL_ALLOC_MEMBLOCK_ATTR_HAS_ROUNDUP is set.
+		 * FW 3.60 accepts 0x1000, 0x10000, 0x100000, or 0x1000000; the default is 0x1000.
+		 */
+		SceSize roundupUnitSize;
+		SceUInt32 SCE_DEPRECATED_EX(field_2C, "use roundupUnitSize instead");
+	};
+	union {
+		struct {
+			SceUInt8 domain;                //!< Domain selector used with ::SCE_KERNEL_ALLOC_MEMBLOCK_ATTR_HAS_DOMAIN; FW 3.60 VM allocations use 2.
+			SceUInt8 reservedDomain[3];     //!< Unused padding on FW 3.60.
+		};
+		SceUInt32 SCE_DEPRECATED_EX(field_30, "use domain instead");
+	};
+	union {
+		/** Allowed sceKernelOpenMemBlock flags: 0x10 (read) or 0x30 (read/write, where supported).
+		 * ::SCE_KERNEL_ALLOC_MEMBLOCK_ATTR_HAS_OPEN_RESTRICTIONS requires
+		 * ::SCE_KERNEL_ALLOC_MEMBLOCK_ATTR_ENABLE_OPEN; enabling open alone defaults to 0x30.
+		 */
+		SceUInt32 allowedOpenFlags;
+		SceUInt32 SCE_DEPRECATED_EX(field_34, "use allowedOpenFlags instead");
+	};
+	union {
+		/** Bit i requires capability i in the opening process's self-auth information.
+		 * Used with ::SCE_KERNEL_ALLOC_MEMBLOCK_ATTR_HAS_OPEN_RESTRICTIONS.
+		 * FW 3.60's open check accepts only capability bits 1 and 133.
+		 */
+		SceUInt32 requiredCapabilityMask[8];
+		struct {
+			SceUInt32 SCE_DEPRECATED_EX(field_38, "use requiredCapabilityMask instead");
+			SceUInt32 SCE_DEPRECATED_EX(field_3C, "use requiredCapabilityMask instead");
+			SceUInt32 SCE_DEPRECATED_EX(field_40, "use requiredCapabilityMask instead");
+			SceUInt32 SCE_DEPRECATED_EX(field_44, "use requiredCapabilityMask instead");
+			SceUInt32 SCE_DEPRECATED_EX(field_48, "use requiredCapabilityMask instead");
+			SceUInt32 SCE_DEPRECATED_EX(field_4C, "use requiredCapabilityMask instead");
+			SceUInt32 SCE_DEPRECATED_EX(field_50, "use requiredCapabilityMask instead");
+			SceUInt32 SCE_DEPRECATED_EX(field_54, "use requiredCapabilityMask instead");
+		};
+	};
 } SceKernelAllocMemBlockKernelOpt;
 VITASDK_BUILD_ASSERT_EQ(0x58, SceKernelAllocMemBlockKernelOpt); // size is from FW 3.60
 
