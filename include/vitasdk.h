@@ -107,6 +107,8 @@
 #include <psp2/videoexport.h>
 #include <psp2/voice.h>
 #include <psp2/vshbridge.h>
+#include <psp2/clipboard.h>
+#include <psp2/codecengine.h>
 
 #include <psp2/np/common.h>
 #include <psp2/np/mgr.h>

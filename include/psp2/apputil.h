@@ -236,6 +236,12 @@ int sceAppUtilCacheMount();
 //! Unmount cache data
 int sceAppUtilCacheUmount();
 
+//! Mount video data
+int sceAppUtilExtVideoMount(void);
+
+//! Unmount video data
+int sceAppUtilExtVideoUmount(void);
+
 //! Get system parameters for int type
 int sceAppUtilSystemParamGetInt(unsigned int paramId, int *value);
 
