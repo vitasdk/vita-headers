@@ -60,6 +60,21 @@ int sceIoIoctl(SceUID fd, unsigned int cmd, void *indata, int inlen, void *outda
   */
 int sceIoIoctlAsync(SceUID fd, unsigned int cmd, void *indata, int inlen, void *outdata, int outlen);
 
+/**
+  * Send a devctl command to a device. (asynchronous)
+  *
+  * @note On firmware 3.65 this starts no request: with valid arguments it returns 0x80020004.
+  *
+  * @param dev - String for the device to send the devctl to (e.g. "ux0:")
+  * @param cmd - The command to send to the device
+  * @param indata - A data block to send to the device, if NULL sends no data
+  * @param inlen - Length of indata, if 0 sends no data
+  * @param outdata - A data block to receive the result of a command, if NULL receives no data
+  * @param outlen - Length of outdata, if 0 receives no data
+  * @return < 0 on error
+  */
+int sceIoDevctlAsync(const char *dev, unsigned int cmd, void *indata, int inlen, void *outdata, int outlen);
+
 #ifdef __cplusplus
 }
 #endif
